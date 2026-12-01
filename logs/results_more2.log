@@ -1,0 +1,75 @@
+goemotions: 480 test, sizes [120, 480, 1800], 24 questions
+  scoring 480 clef-flash choice calls
+  goemotions n=0  Clef-flash choice, zero-shot: 0.650
+  scoring 480 clef-flash calls
+  goemotions n=120  TF-IDF + LR: 0.317
+  goemotions n=120  BGE-M3 + LR: 0.512
+  scoring 120 clef-flash choice calls
+  goemotions n=120  Clef-flash choice probabilities + LR: 0.665
+  scoring 120 clef-flash calls
+  goemotions n=120  Clef-flash 24 questions + LR: 0.533
+  goemotions n=120  Clef-flash 24 questions + choice + LR: 0.637
+  goemotions n=480  TF-IDF + LR: 0.408
+  goemotions n=480  BGE-M3 + LR: 0.525
+  scoring 360 clef-flash choice calls
+  goemotions n=480  Clef-flash choice probabilities + LR: 0.656
+  scoring 360 clef-flash calls
+  goemotions n=480  Clef-flash 24 questions + LR: 0.581
+  goemotions n=480  Clef-flash 24 questions + choice + LR: 0.656
+  goemotions n=1800  TF-IDF + LR: 0.496
+  goemotions n=1800  BGE-M3 + LR: 0.571
+  scoring 1320 clef-flash choice calls
+  goemotions n=1800  Clef-flash choice probabilities + LR: 0.662
+  scoring 1320 clef-flash calls
+  goemotions n=1800  Clef-flash 24 questions + LR: 0.602
+  goemotions n=1800  Clef-flash 24 questions + choice + LR: 0.658
+hatespeech: 500 test, sizes [100, 400, 1600], 24 questions
+  scoring 500 clef-flash choice calls
+  hatespeech n=0  Clef-flash choice, zero-shot: 0.604
+  scoring 500 clef-flash calls
+  hatespeech n=100  TF-IDF + LR: 0.554
+  hatespeech n=100  BGE-M3 + LR: 0.614
+  scoring 100 clef-flash choice calls
+  hatespeech n=100  Clef-flash choice probabilities + LR: 0.618
+  scoring 100 clef-flash calls
+  hatespeech n=100  Clef-flash 24 questions + LR: 0.666
+  hatespeech n=100  Clef-flash 24 questions + choice + LR: 0.694
+  hatespeech n=400  TF-IDF + LR: 0.614
+  hatespeech n=400  BGE-M3 + LR: 0.630
+  scoring 300 clef-flash choice calls
+  hatespeech n=400  Clef-flash choice probabilities + LR: 0.612
+  scoring 300 clef-flash calls
+  hatespeech n=400  Clef-flash 24 questions + LR: 0.700
+  hatespeech n=400  Clef-flash 24 questions + choice + LR: 0.708
+  hatespeech n=1600  TF-IDF + LR: 0.644
+  hatespeech n=1600  BGE-M3 + LR: 0.674
+  scoring 1200 clef-flash choice calls
+  hatespeech n=1600  Clef-flash choice probabilities + LR: 0.616
+  scoring 1200 clef-flash calls
+  hatespeech n=1600  Clef-flash 24 questions + LR: 0.724
+  hatespeech n=1600  Clef-flash 24 questions + choice + LR: 0.724
+argq: 500 test, sizes [100, 400, 1600], 24 questions
+  scoring 500 clef-flash choice calls
+  argq n=0  Clef-flash choice, zero-shot: 0.614
+  scoring 500 clef-flash calls
+  argq n=100  TF-IDF + LR: 0.548
+  argq n=100  BGE-M3 + LR: 0.494
+  scoring 100 clef-flash choice calls
+  argq n=100  Clef-flash choice probabilities + LR: 0.636
+  scoring 100 clef-flash calls
+  argq n=100  Clef-flash 24 questions + LR: 0.636
+  argq n=100  Clef-flash 24 questions + choice + LR: 0.636
+  argq n=400  TF-IDF + LR: 0.510
+  argq n=400  BGE-M3 + LR: 0.600
+  scoring 300 clef-flash choice calls
+  argq n=400  Clef-flash choice probabilities + LR: 0.634
+  scoring 300 clef-flash calls
+  argq n=400  Clef-flash 24 questions + LR: 0.618
+  argq n=400  Clef-flash 24 questions + choice + LR: 0.636
+  argq n=1600  TF-IDF + LR: 0.578
+  argq n=1600  BGE-M3 + LR: 0.648
+  scoring 1200 clef-flash choice calls
+  argq n=1600  Clef-flash choice probabilities + LR: 0.636
+  scoring 1200 clef-flash calls
+  argq n=1600  Clef-flash 24 questions + LR: 0.634
+  argq n=1600  Clef-flash 24 questions + choice + LR: 0.646

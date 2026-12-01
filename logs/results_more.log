@@ -1,0 +1,100 @@
+amazon: 500 test, sizes [100, 400, 1600], 23 questions
+  scoring 500 clef-flash choice calls
+  amazon n=0  Clef-flash choice, zero-shot: 0.976
+  scoring 500 clef-flash calls
+  amazon n=100  TF-IDF + LR: 0.768
+  amazon n=100  BGE-M3 + LR: 0.936
+  scoring 100 clef-flash choice calls
+  amazon n=100  Clef-flash choice probabilities + LR: 0.976
+  scoring 100 clef-flash calls
+  amazon n=100  Clef-flash 24 questions + LR: 0.970
+  amazon n=100  Clef-flash 24 questions + choice + LR: 0.974
+  amazon n=400  TF-IDF + LR: 0.802
+  amazon n=400  BGE-M3 + LR: 0.938
+  scoring 300 clef-flash choice calls
+  amazon n=400  Clef-flash choice probabilities + LR: 0.976
+  scoring 300 clef-flash calls
+  amazon n=400  Clef-flash 24 questions + LR: 0.978
+  amazon n=400  Clef-flash 24 questions + choice + LR: 0.976
+  amazon n=1600  TF-IDF + LR: 0.862
+  amazon n=1600  BGE-M3 + LR: 0.940
+  scoring 1200 clef-flash choice calls
+  amazon n=1600  Clef-flash choice probabilities + LR: 0.976
+  scoring 1200 clef-flash calls
+  amazon n=1600  Clef-flash 24 questions + LR: 0.978
+  amazon n=1600  Clef-flash 24 questions + choice + LR: 0.976
+banking: 400 test, sizes [100, 300, 600], 24 questions
+  scoring 400 clef-flash choice calls
+  banking n=0  Clef-flash choice, zero-shot: 0.963
+  scoring 400 clef-flash calls
+  banking n=100  TF-IDF + LR: 0.698
+  banking n=100  BGE-M3 + LR: 0.902
+  scoring 100 clef-flash choice calls
+  banking n=100  Clef-flash choice probabilities + LR: 0.963
+  scoring 100 clef-flash calls
+  banking n=100  Clef-flash 24 questions + LR: 0.945
+  banking n=100  Clef-flash 24 questions + choice + LR: 0.963
+  banking n=300  TF-IDF + LR: 0.858
+  banking n=300  BGE-M3 + LR: 0.927
+  scoring 200 clef-flash choice calls
+  banking n=300  Clef-flash choice probabilities + LR: 0.963
+  scoring 200 clef-flash calls
+  banking n=300  Clef-flash 24 questions + LR: 0.943
+  banking n=300  Clef-flash 24 questions + choice + LR: 0.963
+  banking n=600  TF-IDF + LR: 0.902
+  banking n=600  BGE-M3 + LR: 0.920
+  scoring 300 clef-flash choice calls
+  banking n=600  Clef-flash choice probabilities + LR: 0.963
+  scoring 300 clef-flash calls
+  banking n=600  Clef-flash 24 questions + LR: 0.943
+  banking n=600  Clef-flash 24 questions + choice + LR: 0.960
+fashion: 500 test, sizes [100, 400, 1600], 24 questions
+  scoring 500 clef-flash choice calls
+  fashion n=0  Clef-flash choice, zero-shot: 0.776
+  scoring 500 clef-flash calls
+  fashion n=100  Colour histogram + LR: 0.248
+  fashion n=100  EmbeddingGemma-2 + LR: 0.724
+  scoring 100 clef-flash choice calls
+  fashion n=100  Clef-flash choice probabilities + LR: 0.808
+  scoring 100 clef-flash calls
+  fashion n=100  Clef-flash 24 questions + LR: 0.820
+  fashion n=100  Clef-flash 24 questions + choice + LR: 0.832
+  fashion n=400  Colour histogram + LR: 0.312
+  fashion n=400  EmbeddingGemma-2 + LR: 0.786
+  scoring 300 clef-flash choice calls
+  fashion n=400  Clef-flash choice probabilities + LR: 0.806
+  scoring 300 clef-flash calls
+  fashion n=400  Clef-flash 24 questions + LR: 0.844
+  fashion n=400  Clef-flash 24 questions + choice + LR: 0.852
+  fashion n=1600  Colour histogram + LR: 0.334
+  fashion n=1600  EmbeddingGemma-2 + LR: 0.814
+  scoring 1200 clef-flash choice calls
+  fashion n=1600  Clef-flash choice probabilities + LR: 0.822
+  scoring 1200 clef-flash calls
+  fashion n=1600  Clef-flash 24 questions + LR: 0.844
+  fashion n=1600  Clef-flash 24 questions + choice + LR: 0.860
+beans: 261 test, sizes [90, 360, 900], 24 questions
+  scoring 261 clef-flash choice calls
+  beans n=0  Clef-flash choice, zero-shot: 0.709
+  scoring 261 clef-flash calls
+  beans n=90  Colour histogram + LR: 0.586
+  beans n=90  EmbeddingGemma-2 + LR: 0.866
+  scoring 90 clef-flash choice calls
+  beans n=90  Clef-flash choice probabilities + LR: 0.736
+  scoring 90 clef-flash calls
+  beans n=90  Clef-flash 24 questions + LR: 0.962
+  beans n=90  Clef-flash 24 questions + choice + LR: 0.935
+  beans n=360  Colour histogram + LR: 0.659
+  beans n=360  EmbeddingGemma-2 + LR: 0.912
+  scoring 270 clef-flash choice calls
+  beans n=360  Clef-flash choice probabilities + LR: 0.743
+  scoring 270 clef-flash calls
+  beans n=360  Clef-flash 24 questions + LR: 0.966
+  beans n=360  Clef-flash 24 questions + choice + LR: 0.954
+  beans n=900  Colour histogram + LR: 0.678
+  beans n=900  EmbeddingGemma-2 + LR: 0.923
+  scoring 540 clef-flash choice calls
+  beans n=900  Clef-flash choice probabilities + LR: 0.747
+  scoring 540 clef-flash calls
+  beans n=900  Clef-flash 24 questions + LR: 0.966
+  beans n=900  Clef-flash 24 questions + choice + LR: 0.954

@@ -1,0 +1,428 @@
+{
+  "amazon": {
+    "test_size": 500,
+    "classes": 2,
+    "results": {
+      "questions": [
+        "Does the review mention a product defect?",
+        "Is the reviewer satisfied with their purchase?",
+        "Does the text contain the word 'love'?",
+        "Is the product described as functioning as expected?",
+        "Does the reviewer mention a competitor's product?",
+        "Does the text express frustration?",
+        "Is the product described as being of good quality?",
+        "Does the review mention a positive experience with customer service?",
+        "Does the text contain the word 'hate'?",
+        "Is the reviewer happy with the product's price?",
+        "Does the review mention a missing feature?",
+        "Does the text describe the product as meeting expectations?",
+        "Is the reviewer disappointed with their purchase?",
+        "Does the review mention a problem with delivery?",
+        "Does the text contain superlatives such as 'best' or 'worst'?",
+        "Is the product described as being easy to use?",
+        "Does the review mention a comparison to a previous version?",
+        "Does the text express enthusiasm?",
+        "Is the reviewer unhappy with the product's performance?",
+        "Does the review mention a recommendation to others?",
+        "Does the text contain the word 'disappointed'?",
+        "Is the product described as having a good design?",
+        "Does the review mention a complaint about the product's durability?"
+      ],
+      "Clef-flash choice, zero-shot": {
+        "0": 0.976
+      },
+      "TF-IDF + LR": {
+        "100": 0.768,
+        "400": 0.802,
+        "1600": 0.862
+      },
+      "BGE-M3 + LR": {
+        "100": 0.936,
+        "400": 0.938,
+        "1600": 0.94
+      },
+      "Clef-flash choice probabilities + LR": {
+        "100": 0.976,
+        "400": 0.976,
+        "1600": 0.976
+      },
+      "Clef-flash 24 questions + LR": {
+        "100": 0.97,
+        "400": 0.978,
+        "1600": 0.978
+      },
+      "Clef-flash 24 questions + choice + LR": {
+        "100": 0.974,
+        "400": 0.976,
+        "1600": 0.976
+      }
+    },
+    "clef_tokens": 0
+  },
+  "banking": {
+    "test_size": 400,
+    "classes": 10,
+    "results": {
+      "questions": [
+        "Is the message about a card that has not arrived yet?",
+        "Does the message mention a specific time or date?",
+        "Is the customer asking for an estimate of time?",
+        "Does the message say a card is not working as expected?",
+        "Is there a mention of an unrecognised transaction?",
+        "Does the message express concern about card security?",
+        "Is the customer inquiring about a fee charged to their account?",
+        "Does the message mention a payment being declined?",
+        "Is the customer asking about the status of a payment?",
+        "Does the message say a card was lost or cannot be found?",
+        "Was the card taken by an ATM?",
+        "Is the customer asking why a payment is still pending?",
+        "Does the message imply the customer is surprised by a transaction?",
+        "Is the message about a problem with a card payment?",
+        "Does the message ask for clarification on a charge?",
+        "Is the customer reporting an issue with their card?",
+        "Does the message mention a card being stolen?",
+        "Is the customer asking about the delivery of a new card?",
+        "Does the message express concern about a payment not going through?",
+        "Is the message inquiring about the card delivery process?",
+        "Does the message say the customer does not recognise a payment?",
+        "Is the customer asking about the status of a card order?",
+        "Does the message mention an unexpected charge on the customer's account?",
+        "Is the message about a problem occurring when trying to use the card?"
+      ],
+      "Clef-flash choice, zero-shot": {
+        "0": 0.9625
+      },
+      "TF-IDF + LR": {
+        "100": 0.6975,
+        "300": 0.8575,
+        "600": 0.9025
+      },
+      "BGE-M3 + LR": {
+        "100": 0.9025,
+        "300": 0.9275,
+        "600": 0.92
+      },
+      "Clef-flash choice probabilities + LR": {
+        "100": 0.9625,
+        "300": 0.9625,
+        "600": 0.9625
+      },
+      "Clef-flash 24 questions + LR": {
+        "100": 0.945,
+        "300": 0.9425,
+        "600": 0.9425
+      },
+      "Clef-flash 24 questions + choice + LR": {
+        "100": 0.9625,
+        "300": 0.9625,
+        "600": 0.96
+      }
+    },
+    "clef_tokens": 0
+  },
+  "fashion": {
+    "test_size": 500,
+    "classes": 10,
+    "results": {
+      "questions": [
+        "Is the main object primarily covering the upper body?",
+        "Are there sleeves visible?",
+        "Is the object primarily made of a solid colour?",
+        "Does the object have laces?",
+        "Is the object worn on the feet?",
+        "Are there straps visible?",
+        "Does the object have a zipper?",
+        "Is the object longer than it is wide?",
+        "Are there buttons visible?",
+        "Does the object have a heel?",
+        "Is the object made of a textured material?",
+        "Are there multiple colours visible?",
+        "Does the object have a hood?",
+        "Is the object typically worn in cold weather?",
+        "Are there buckles visible?",
+        "Does the object have a sole?",
+        "Is the object made of a smooth material?",
+        "Are there pockets visible?",
+        "Does the object have a distinctive pattern?",
+        "Is the object typically worn for athletic purposes?",
+        "Are there seams visible that suggest a tubular shape?",
+        "Does the object have an opening at the top?",
+        "Is the object small enough to be held in one hand?",
+        "Are there multiple objects visible?"
+      ],
+      "Clef-flash choice, zero-shot": {
+        "0": 0.776
+      },
+      "Colour histogram + LR": {
+        "100": 0.248,
+        "400": 0.312,
+        "1600": 0.334
+      },
+      "EmbeddingGemma-2 + LR": {
+        "100": 0.724,
+        "400": 0.786,
+        "1600": 0.814
+      },
+      "Clef-flash choice probabilities + LR": {
+        "100": 0.808,
+        "400": 0.806,
+        "1600": 0.822
+      },
+      "Clef-flash 24 questions + LR": {
+        "100": 0.82,
+        "400": 0.844,
+        "1600": 0.844
+      },
+      "Clef-flash 24 questions + choice + LR": {
+        "100": 0.832,
+        "400": 0.852,
+        "1600": 0.86
+      }
+    },
+    "clef_tokens": 0
+  },
+  "beans": {
+    "test_size": 261,
+    "classes": 3,
+    "results": {
+      "questions": [
+        "Is the leaf predominantly green?",
+        "Are there any yellow patches on the leaf?",
+        "Are the edges of the leaf smooth?",
+        "Is there a mix of brown and yellow on the leaf?",
+        "Are the veins of the leaf visible?",
+        "Are there small, raised bumps on the leaf?",
+        "Is the surface of the leaf glossy?",
+        "Are there any long, thin streaks on the leaf?",
+        "Is the color of the leaf uniform?",
+        "Are there circular patterns on the leaf?",
+        "Is the texture of the leaf rough?",
+        "Are there any white or light-colored spots on the leaf?",
+        "Do the edges of the leaf have a wavy pattern?",
+        "Is the leaf wilting or droopy?",
+        "Are there small, dark spots on the leaf?",
+        "Is the color of the leaf a bright green?",
+        "Are there any tears or holes in the leaf?",
+        "Are the stems or veins of the leaf discolored?",
+        "Is the pattern on the leaf symmetrical?",
+        "Are there any powdery patches on the leaf?",
+        "Is the edge of the leaf curled or rolled?",
+        "Are there any large, blotchy areas on the leaf?",
+        "Is the leaf a pale or washed-out green?",
+        "Are there any tiny, black dots on the leaf?"
+      ],
+      "Clef-flash choice, zero-shot": {
+        "0": 0.7088122605363985
+      },
+      "Colour histogram + LR": {
+        "90": 0.5862068965517241,
+        "360": 0.6590038314176245,
+        "900": 0.6781609195402298
+      },
+      "EmbeddingGemma-2 + LR": {
+        "90": 0.8659003831417624,
+        "360": 0.9118773946360154,
+        "900": 0.9233716475095786
+      },
+      "Clef-flash choice probabilities + LR": {
+        "90": 0.735632183908046,
+        "360": 0.7432950191570882,
+        "900": 0.7471264367816092
+      },
+      "Clef-flash 24 questions + LR": {
+        "90": 0.9616858237547893,
+        "360": 0.9655172413793104,
+        "900": 0.9655172413793104
+      },
+      "Clef-flash 24 questions + choice + LR": {
+        "90": 0.9348659003831418,
+        "360": 0.9540229885057471,
+        "900": 0.9540229885057471
+      }
+    },
+    "clef_tokens": 0
+  },
+  "goemotions": {
+    "test_size": 480,
+    "classes": 6,
+    "results": {
+      "questions": [
+        "Is the tone of the comment strongly negative?",
+        "Does the comment express frustration with a situation?",
+        "Is the language used aggressive or confrontational?",
+        "Does the comment imply that someone or something is at fault?",
+        "Is the comment sarcastic?",
+        "Does the comment express a sense of hopelessness?",
+        "Is the comment directed at a specific person or group?",
+        "Does the comment contain strong profanity or insults?",
+        "Is the tone of the comment resigned or defeated?",
+        "Does the comment express a sense of surprise or shock?",
+        "Is the comment questioning or seeking clarification?",
+        "Does the comment imply that something is unacceptable or unjust?",
+        "Is the language used formal or polite?",
+        "Does the comment express a sense of regret or sorrow?",
+        "Is the comment brief and to the point?",
+        "Does the comment contain rhetorical questions?",
+        "Is the tone of the comment ironic or mocking?",
+        "Does the comment express a sense of disillusionment?",
+        "Is the comment focused on a specific event or incident?",
+        "Does the comment imply that someone has made a mistake?",
+        "Is the tone of the comment urgent or demanding?",
+        "Does the comment express a sense of distaste or revulsion?",
+        "Is the comment seeking to provoke a reaction or response?",
+        "Does the comment contain a clear statement of opinion or belief?"
+      ],
+      "Clef-flash choice, zero-shot": {
+        "0": 0.65
+      },
+      "TF-IDF + LR": {
+        "120": 0.31666666666666665,
+        "480": 0.4083333333333333,
+        "1800": 0.49583333333333335
+      },
+      "BGE-M3 + LR": {
+        "120": 0.5125,
+        "480": 0.525,
+        "1800": 0.5708333333333333
+      },
+      "Clef-flash choice probabilities + LR": {
+        "120": 0.6645833333333333,
+        "480": 0.65625,
+        "1800": 0.6625
+      },
+      "Clef-flash 24 questions + LR": {
+        "120": 0.5333333333333333,
+        "480": 0.58125,
+        "1800": 0.6020833333333333
+      },
+      "Clef-flash 24 questions + choice + LR": {
+        "120": 0.6375,
+        "480": 0.65625,
+        "1800": 0.6583333333333333
+      }
+    },
+    "clef_tokens": 0
+  },
+  "hatespeech": {
+    "test_size": 500,
+    "classes": 2,
+    "results": {
+      "questions": [
+        "Does the text contain derogatory language?",
+        "Is the text directed at a specific individual?",
+        "Does the text express a negative sentiment?",
+        "Does the text mention a person's identity?",
+        "Is the tone of the text aggressive?",
+        "Does the text contain a personal attack?",
+        "Is the language used in the text respectful?",
+        "Does the text generalize about a group of people?",
+        "Does the text use sarcasm?",
+        "Is the text criticizing a behavior or action?",
+        "Does the text use dehumanizing language?",
+        "Is the text focused on a person's characteristics?",
+        "Does the text contain a threat?",
+        "Is the text discussing a social issue?",
+        "Does the text use inflammatory language?",
+        "Is the text targeting a specific group?",
+        "Does the text express empathy or understanding?",
+        "Is the text a personal opinion or viewpoint?",
+        "Does the text use discriminatory language?",
+        "Is the text attempting to provoke a reaction?",
+        "Does the text contain hate-filled rhetoric?",
+        "Is the text condemning a particular behavior?",
+        "Does the text use stereotypes or biases?",
+        "Is the text respectful in its criticism?"
+      ],
+      "Clef-flash choice, zero-shot": {
+        "0": 0.604
+      },
+      "TF-IDF + LR": {
+        "100": 0.554,
+        "400": 0.614,
+        "1600": 0.644
+      },
+      "BGE-M3 + LR": {
+        "100": 0.614,
+        "400": 0.63,
+        "1600": 0.674
+      },
+      "Clef-flash choice probabilities + LR": {
+        "100": 0.618,
+        "400": 0.612,
+        "1600": 0.616
+      },
+      "Clef-flash 24 questions + LR": {
+        "100": 0.666,
+        "400": 0.7,
+        "1600": 0.724
+      },
+      "Clef-flash 24 questions + choice + LR": {
+        "100": 0.694,
+        "400": 0.708,
+        "1600": 0.724
+      }
+    },
+    "clef_tokens": 0
+  },
+  "argq": {
+    "test_size": 500,
+    "classes": 2,
+    "results": {
+      "questions": [
+        "Is the argument based on factual information?",
+        "Does the argument use emotional language?",
+        "Is the argument related to the debate topic?",
+        "Does the argument present a clear claim?",
+        "Is the argument supported by evidence?",
+        "Does the argument use logical reasoning?",
+        "Is the argument concise and to the point?",
+        "Does the argument use rhetorical devices?",
+        "Is the argument free of grammatical errors?",
+        "Does the argument address potential counterarguments?",
+        "Is the argument written in a formal tone?",
+        "Does the argument use persuasive language?",
+        "Is the argument easy to understand?",
+        "Does the argument rely on personal opinions?",
+        "Is the argument grounded in scientific research?",
+        "Does the argument use hyperbolic language?",
+        "Is the argument relevant to the target audience?",
+        "Does the argument use a clear and consistent structure?",
+        "Is the argument free of biased language?",
+        "Does the argument use real-life examples?",
+        "Is the argument supported by expert opinions?",
+        "Does the argument use a respectful tone?",
+        "Is the argument focused on a specific aspect of the topic?",
+        "Does the argument avoid using clich\u00e9s?"
+      ],
+      "Clef-flash choice, zero-shot": {
+        "0": 0.614
+      },
+      "TF-IDF + LR": {
+        "100": 0.548,
+        "400": 0.51,
+        "1600": 0.578
+      },
+      "BGE-M3 + LR": {
+        "100": 0.494,
+        "400": 0.6,
+        "1600": 0.648
+      },
+      "Clef-flash choice probabilities + LR": {
+        "100": 0.636,
+        "400": 0.634,
+        "1600": 0.636
+      },
+      "Clef-flash 24 questions + LR": {
+        "100": 0.636,
+        "400": 0.618,
+        "1600": 0.634
+      },
+      "Clef-flash 24 questions + choice + LR": {
+        "100": 0.636,
+        "400": 0.636,
+        "1600": 0.646
+      }
+    },
+    "clef_tokens": 0
+  }
+}

@@ -1,0 +1,36 @@
+  n=  100  TF-IDF + LR: 0.518
+  n=  100  BGE-M3 + LR: 0.604
+  scoring 99 clef-flash calls
+  n=  100  Clef-flash direct question: 0.806
+  scoring 99 clef-flash calls
+  n=  100  Clef-flash 16 questions + LR: 0.806
+  n=  100  Clef-flash 16 questions + direct + LR: 0.808
+  n=  400  TF-IDF + LR: 0.590
+  n=  400  BGE-M3 + LR: 0.642
+  scoring 295 clef-flash calls
+  n=  400  Clef-flash direct question: 0.808
+  scoring 295 clef-flash calls
+  n=  400  Clef-flash 16 questions + LR: 0.826
+  n=  400  Clef-flash 16 questions + direct + LR: 0.824
+  n= 1600  TF-IDF + LR: 0.622
+  n= 1600  BGE-M3 + LR: 0.690
+  scoring 1177 clef-flash calls
+  n= 1600  Clef-flash direct question: 0.796
+  scoring 1177 clef-flash calls
+  n= 1600  Clef-flash 16 questions + LR: 0.828
+  n= 1600  Clef-flash 16 questions + direct + LR: 0.832
+  n= 6400  TF-IDF + LR: 0.662
+  n= 6400  BGE-M3 + LR: 0.710
+  scoring 4707 clef-flash calls
+  n= 6400  Clef-flash direct question: 0.796
+  scoring 4707 clef-flash calls
+  n= 6400  Clef-flash 16 questions + LR: 0.828
+  n= 6400  Clef-flash 16 questions + direct + LR: 0.828
+
+| Method | n=100 | n=400 | n=1600 | n=6400 |
+|---|---|---|---|---|
+| TF-IDF + LR | 0.518 | 0.590 | 0.622 | 0.662 |
+| BGE-M3 + LR | 0.604 | 0.642 | 0.690 | 0.710 |
+| Clef-flash direct question | 0.806 | 0.808 | 0.796 | 0.796 |
+| Clef-flash 16 questions + LR | 0.806 | 0.826 | 0.828 | 0.828 |
+| Clef-flash 16 questions + direct + LR | 0.808 | 0.824 | 0.832 | 0.828 |

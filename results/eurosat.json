@@ -1,0 +1,59 @@
+{
+  "questions": [
+    "Is the image mostly green?",
+    "Are there straight lines in the image?",
+    "Is there a large amount of blue in the image?",
+    "Are there rectangular shapes in the image?",
+    "Does the image contain a grid-like pattern?",
+    "Is there a dominant dark green color?",
+    "Are there curved or winding paths in the image?",
+    "Does the image show a mix of green and brown colors?",
+    "Are there clusters of small, similar-shaped objects?",
+    "Is there a long, straight, and thin white or gray line?",
+    "Does the image contain a large area of uniform color?",
+    "Are there scattered, isolated green patches?",
+    "Is there a prominent, meandering blue line?",
+    "Does the image show a repeating pattern of shapes?",
+    "Are there large, dark gray or black areas?",
+    "Is the image dominated by a single, bright color?",
+    "Are there thin, linear features that intersect each other?",
+    "Does the image contain rounded or irregular shapes?",
+    "Is there a high contrast between light and dark areas?",
+    "Are there parallel lines or strips in the image?",
+    "Does the image show evidence of organized human development?",
+    "Is there a large, open area with minimal features?",
+    "Are there small, dispersed, and irregularly-shaped green areas?",
+    "Does the image contain a network of interconnected lines?"
+  ],
+  "results": {
+    "Clef-flash 10-way choice, zero-shot": {
+      "0": 0.614
+    },
+    "Colour histogram + LR": {
+      "100": 0.434,
+      "400": 0.504,
+      "1600": 0.59
+    },
+    "EmbeddingGemma-2 + LR": {
+      "100": 0.828,
+      "400": 0.876,
+      "1600": 0.914
+    },
+    "Clef-flash choice probabilities + LR": {
+      "100": 0.68,
+      "400": 0.702,
+      "1600": 0.746
+    },
+    "Clef-flash 24 questions + LR": {
+      "100": 0.838,
+      "400": 0.854,
+      "1600": 0.89
+    },
+    "Clef-flash 24 questions + choice + LR": {
+      "100": 0.864,
+      "400": 0.886,
+      "1600": 0.902
+    }
+  },
+  "clef_tokens": 0
+}

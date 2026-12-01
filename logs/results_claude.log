@@ -1,0 +1,18 @@
+civil    claude-haiku-5-5   acc 0.660  refusals 0  errors 0  $0.052/1k  p50 1262 ms
+civil    claude-sonnet-5-5  acc 0.640  refusals 0  errors 0  $0.921/1k  p50 1315 ms
+civil    claude-opus-5-5    acc 0.684  refusals 0  errors 0  $1.947/1k  p50 1368 ms
+eurosat  claude-haiku-5-5   acc 0.524  refusals 0  errors 0  $0.061/1k
+eurosat  claude-sonnet-5-5  acc 0.510  refusals 0  errors 0  $1.210/1k
+eurosat  claude-opus-5-5    acc 0.498  refusals 0  errors 0  $2.426/1k
+amazon   claude-haiku-5-5   acc 0.974  refusals 0  errors 0  $0.047/1k
+amazon   claude-sonnet-5-5  acc 0.982  refusals 0  errors 0  $0.948/1k
+amazon   claude-opus-5-5    acc 0.980  refusals 0  errors 0  $1.895/1k
+banking  claude-haiku-5-5   acc 0.930  refusals 0  errors 0  $0.068/1k
+banking  claude-sonnet-5-5  acc 0.940  refusals 0  errors 0  $1.359/1k
+banking  claude-opus-5-5    acc 0.945  refusals 0  errors 0  $2.797/1k
+fashion  claude-haiku-5-5   acc 0.558  refusals 0  errors 0  $0.066/1k
+fashion  claude-sonnet-5-5  acc 0.782  refusals 0  errors 0  $1.154/1k
+fashion  claude-opus-5-5    acc 0.768  refusals 0  errors 0  $2.308/1k
+beans    claude-haiku-5-5   acc 0.759  refusals 0  errors 0  $0.102/1k
+beans    claude-sonnet-5-5  acc 0.644  refusals 0  errors 0  $1.521/1k
+beans    claude-opus-5-5    acc 0.705  refusals 0  errors 0  $3.044/1k

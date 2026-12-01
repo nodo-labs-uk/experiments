@@ -1,0 +1,12 @@
+{
+  "questions_2_axes": 0.802,
+  "questions_all": 0.814,
+  "questions_dims": 16,
+  "bge_2_pcs": 0.584,
+  "bge_all": 0.648,
+  "bge_dims": 1024,
+  "bge_pca_variance": [
+    0.039,
+    0.027
+  ]
+}

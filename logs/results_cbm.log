@@ -1,0 +1,39 @@
+  scoring 400 clef-flash calls
+  scoring 500 clef-flash calls
+round 0: 16 questions  train-CV 0.775  test 0.814  kept
+  scoring 400 clef-flash calls
+  scoring 500 clef-flash calls
+round 1: 20 questions  train-CV 0.770  test 0.818  rejected
+  scoring 400 clef-flash calls
+  scoring 500 clef-flash calls
+round 2: 20 questions  train-CV 0.760  test 0.822  rejected
+  scoring 400 clef-flash calls
+  scoring 500 clef-flash calls
+round 3: 20 questions  train-CV 0.762  test 0.818  rejected
+  scoring 400 clef-flash calls
+  scoring 500 clef-flash calls
+round 4: 20 questions  train-CV 0.767  test 0.810  rejected
+  scoring 400 clef-flash calls
+  scoring 500 clef-flash calls
+round 5: 20 questions  train-CV 0.775  test 0.816  rejected
+  scoring 400 clef-flash calls
+  scoring 500 clef-flash calls
+round 6: 20 questions  train-CV 0.770  test 0.820  rejected
+
+best: train-CV 0.775  test 0.814  (277s, 5642029 Clef tokens)
+  +1.89  Does the comment use profanity or strong language?
+  -1.09  Is the language used in the comment formal or informal?
+  +1.04  Does the comment contain a personal attack or insult?
+  +0.92  Is the comment brief and to the point, or is it lengthy and rambling?
+  +0.91  Does the comment contain a generalization or stereotype?
+  +0.83  Does the comment express a strong emotion such as anger or frustration?
+  +0.54  Is the comment attempting to provoke a reaction or argument?
+  -0.47  Is the comment discussing a current event or news story?
+  +0.43  Is the comment discussing a sensitive topic such as race or religion?
+  +0.38  Does the comment use rhetorical questions or mocking tone?
+  -0.37  Is the tone of the comment sarcastic?
+  -0.33  Does the comment contain the word 'hate'?
+  +0.32  Is the comment directed at a specific individual or group?
+  +0.30  Is the comment responding to a previous comment or statement?
+  -0.12  Does the comment use capital letters or excessive punctuation for emphasis?
+  -0.01  Does the comment mention a political figure or party?

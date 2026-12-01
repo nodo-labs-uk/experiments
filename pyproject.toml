@@ -1,0 +1,15 @@
+[project]
+name = "questions-as-features"
+version = "0.1.0"
+description = "Classifiers built from a decision model's answers to yes/no questions, compared with embeddings and Claude on nine datasets."
+requires-python = ">=3.15"
+dependencies = [
+    "anthropic>=2.15.0",
+    "httpx>=0.29.0",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pyarrow>=26.0.1",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+]

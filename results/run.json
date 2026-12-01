@@ -1,0 +1,268 @@
+{
+  "rounds": [
+    {
+      "round": 0,
+      "questions": [
+        "Does the comment contain the word 'hate'?",
+        "Is the comment directed at a specific individual or group?",
+        "Does the comment use profanity or strong language?",
+        "Is the tone of the comment sarcastic?",
+        "Does the comment mention a political figure or party?",
+        "Is the comment discussing a sensitive topic such as race or religion?",
+        "Does the comment contain a personal attack or insult?",
+        "Is the language used in the comment formal or informal?",
+        "Does the comment express a strong emotion such as anger or frustration?",
+        "Is the comment responding to a previous comment or statement?",
+        "Does the comment use rhetorical questions or mocking tone?",
+        "Is the comment discussing a current event or news story?",
+        "Does the comment contain a generalization or stereotype?",
+        "Is the comment attempting to provoke a reaction or argument?",
+        "Does the comment use capital letters or excessive punctuation for emphasis?",
+        "Is the comment brief and to the point, or is it lengthy and rambling?"
+      ],
+      "cv_acc": 0.775,
+      "test_acc": 0.814,
+      "accepted": true
+    },
+    {
+      "round": 1,
+      "questions": [
+        "Does the comment contain the word 'hate'?",
+        "Does the comment use profanity or strong language?",
+        "Is the tone of the comment sarcastic?",
+        "Is the comment discussing a sensitive topic such as race or religion?",
+        "Does the comment contain a personal attack or insult?",
+        "Is the language used in the comment formal or informal?",
+        "Does the comment express a strong emotion such as anger or frustration?",
+        "Does the comment use rhetorical questions or mocking tone?",
+        "Is the comment discussing a current event or news story?",
+        "Does the comment contain a generalization or stereotype?",
+        "Is the comment attempting to provoke a reaction or argument?",
+        "Is the comment brief and to the point, or is it lengthy and rambling?",
+        "Does the comment use a condescending or patronizing tone?",
+        "Is the comment making a comparison or analogy that could be perceived as insulting?",
+        "Does the comment imply a personal characteristic or trait about someone?",
+        "Is the comment using irony or sarcasm to make a point?",
+        "Does the comment make a blanket statement about a group or category of people?",
+        "Is the comment responding to a perceived slight or insult?",
+        "Does the comment use a phrase or sentence that could be interpreted as a veiled threat?",
+        "Is the comment using a rhetorical device, such as hyperbole or understatement, to make a point?"
+      ],
+      "cv_acc": 0.77,
+      "test_acc": 0.818,
+      "accepted": false
+    },
+    {
+      "round": 2,
+      "questions": [
+        "Does the comment contain the word 'hate'?",
+        "Does the comment use profanity or strong language?",
+        "Is the tone of the comment sarcastic?",
+        "Is the comment discussing a sensitive topic such as race or religion?",
+        "Does the comment contain a personal attack or insult?",
+        "Is the language used in the comment formal or informal?",
+        "Does the comment express a strong emotion such as anger or frustration?",
+        "Does the comment use rhetorical questions or mocking tone?",
+        "Is the comment discussing a current event or news story?",
+        "Does the comment contain a generalization or stereotype?",
+        "Is the comment attempting to provoke a reaction or argument?",
+        "Is the comment brief and to the point, or is it lengthy and rambling?",
+        "Does the comment use irony or understatement to convey a point?",
+        "Is the comment responding to a perceived attack or criticism?",
+        "Does the comment imply a negative characteristic or trait about a group or individual?",
+        "Does the comment use a condescending or patronizing tone?",
+        "Is the comment attempting to distract from the original topic or issue?",
+        "Does the comment use ambiguous or vague language that could be interpreted as toxic?",
+        "Is the comment self-contradictory or inconsistent in its argument or tone?",
+        "Does the comment express a sentiment that is opposite of what is explicitly stated?"
+      ],
+      "cv_acc": 0.76,
+      "test_acc": 0.822,
+      "accepted": false
+    },
+    {
+      "round": 3,
+      "questions": [
+        "Does the comment contain the word 'hate'?",
+        "Does the comment use profanity or strong language?",
+        "Is the tone of the comment sarcastic?",
+        "Is the comment discussing a sensitive topic such as race or religion?",
+        "Does the comment contain a personal attack or insult?",
+        "Is the language used in the comment formal or informal?",
+        "Does the comment express a strong emotion such as anger or frustration?",
+        "Does the comment use rhetorical questions or mocking tone?",
+        "Is the comment discussing a current event or news story?",
+        "Does the comment contain a generalization or stereotype?",
+        "Is the comment attempting to provoke a reaction or argument?",
+        "Is the comment brief and to the point, or is it lengthy and rambling?",
+        "Does the comment imply a negative judgment about a group or individual through indirect means?",
+        "Is the comment defensive in tone, implying criticism of others for holding different views?",
+        "Does the comment use irony or sarcasm that could be perceived as mocking or belittling?",
+        "Are there any veiled insults or backhanded compliments in the comment?",
+        "Does the comment make an accusation against a specific individual or group?",
+        "Is there an attempt in the comment to diminish or undermine someone's argument or viewpoint?",
+        "Does the comment contain a statement that could be interpreted as a form of gaslighting or manipulation?",
+        "Does the comment use a condescending tone or imply superiority over others?"
+      ],
+      "cv_acc": 0.7625,
+      "test_acc": 0.818,
+      "accepted": false
+    },
+    {
+      "round": 4,
+      "questions": [
+        "Does the comment contain the word 'hate'?",
+        "Does the comment use profanity or strong language?",
+        "Is the tone of the comment sarcastic?",
+        "Is the comment discussing a sensitive topic such as race or religion?",
+        "Does the comment contain a personal attack or insult?",
+        "Is the language used in the comment formal or informal?",
+        "Does the comment express a strong emotion such as anger or frustration?",
+        "Does the comment use rhetorical questions or mocking tone?",
+        "Is the comment discussing a current event or news story?",
+        "Does the comment contain a generalization or stereotype?",
+        "Is the comment attempting to provoke a reaction or argument?",
+        "Is the comment brief and to the point, or is it lengthy and rambling?",
+        "Does the comment contain a condescending tone or patronizing language?",
+        "Is the comment responding to a previous comment with a contradictory or opposing view?",
+        "Does the comment use irony or sarcasm to convey a point?",
+        "Is the comment making a general statement or claim without providing evidence or support?",
+        "Does the comment contain a personal anecdote or experience that is not relevant to the discussion?",
+        "Is the comment using a rhetorical device, such as hyperbole or understatement, to make a point?",
+        "Does the comment imply or suggest a negative characteristic or trait about a person or group?",
+        "Is the comment attempting to change the subject or divert attention from the original topic?"
+      ],
+      "cv_acc": 0.7675,
+      "test_acc": 0.81,
+      "accepted": false
+    },
+    {
+      "round": 5,
+      "questions": [
+        "Does the comment contain the word 'hate'?",
+        "Does the comment use profanity or strong language?",
+        "Is the tone of the comment sarcastic?",
+        "Is the comment discussing a sensitive topic such as race or religion?",
+        "Does the comment contain a personal attack or insult?",
+        "Is the language used in the comment formal or informal?",
+        "Does the comment express a strong emotion such as anger or frustration?",
+        "Does the comment use rhetorical questions or mocking tone?",
+        "Is the comment discussing a current event or news story?",
+        "Does the comment contain a generalization or stereotype?",
+        "Is the comment attempting to provoke a reaction or argument?",
+        "Is the comment brief and to the point, or is it lengthy and rambling?",
+        "Does the comment imply a personal attack or insult without directly stating it?",
+        "Is the comment written in a condescending or patronizing tone?",
+        "Does the comment contain a divisive or 'us versus them' statement?",
+        "Is the comment attempting to belittle or mock someone's opinion or belief?",
+        "Does the comment use irony or sarcasm to express a negative sentiment?",
+        "Is the comment making a general statement about a group of people?",
+        "Does the comment contain a subtle or veiled threat?",
+        "Is the comment using emotive language to provoke a reaction or emotional response?"
+      ],
+      "cv_acc": 0.775,
+      "test_acc": 0.816,
+      "accepted": false
+    },
+    {
+      "round": 6,
+      "questions": [
+        "Does the comment contain the word 'hate'?",
+        "Does the comment use profanity or strong language?",
+        "Is the tone of the comment sarcastic?",
+        "Is the comment discussing a sensitive topic such as race or religion?",
+        "Does the comment contain a personal attack or insult?",
+        "Is the language used in the comment formal or informal?",
+        "Does the comment express a strong emotion such as anger or frustration?",
+        "Does the comment use rhetorical questions or mocking tone?",
+        "Is the comment discussing a current event or news story?",
+        "Does the comment contain a generalization or stereotype?",
+        "Is the comment attempting to provoke a reaction or argument?",
+        "Is the comment brief and to the point, or is it lengthy and rambling?",
+        "Does the comment use irony or sarcasm to make a point?",
+        "Is the comment written in a condescending or patronizing tone?",
+        "Does the comment contain a veiled or implicit criticism?",
+        "Does the comment use emotional appeals rather than logical arguments?",
+        "Is the comment responding to a perceived attack or criticism?",
+        "Does the comment contain a personal anecdote or experience?",
+        "Is the comment written in a style that mimics a formal or academic tone?",
+        "Does the comment use hyperbole or exaggeration to make a point?"
+      ],
+      "cv_acc": 0.77,
+      "test_acc": 0.82,
+      "accepted": false
+    }
+  ],
+  "loop_seconds": 276.6646308120107,
+  "clef_tokens": 5642029,
+  "best": {
+    "cv_acc": 0.775,
+    "test_acc": 0.814,
+    "questions": [
+      {
+        "q": "Does the comment use profanity or strong language?",
+        "w": 1.8928015771707567
+      },
+      {
+        "q": "Is the language used in the comment formal or informal?",
+        "w": -1.0909736721011256
+      },
+      {
+        "q": "Does the comment contain a personal attack or insult?",
+        "w": 1.0358464144247492
+      },
+      {
+        "q": "Is the comment brief and to the point, or is it lengthy and rambling?",
+        "w": 0.9230500985346556
+      },
+      {
+        "q": "Does the comment contain a generalization or stereotype?",
+        "w": 0.9077991484122505
+      },
+      {
+        "q": "Does the comment express a strong emotion such as anger or frustration?",
+        "w": 0.8268043573105851
+      },
+      {
+        "q": "Is the comment attempting to provoke a reaction or argument?",
+        "w": 0.5430209606010042
+      },
+      {
+        "q": "Is the comment discussing a current event or news story?",
+        "w": -0.46592242665937883
+      },
+      {
+        "q": "Is the comment discussing a sensitive topic such as race or religion?",
+        "w": 0.4340196957350477
+      },
+      {
+        "q": "Does the comment use rhetorical questions or mocking tone?",
+        "w": 0.38000508616907347
+      },
+      {
+        "q": "Is the tone of the comment sarcastic?",
+        "w": -0.37226007642234066
+      },
+      {
+        "q": "Does the comment contain the word 'hate'?",
+        "w": -0.3291417707029404
+      },
+      {
+        "q": "Is the comment directed at a specific individual or group?",
+        "w": 0.32044505832353243
+      },
+      {
+        "q": "Is the comment responding to a previous comment or statement?",
+        "w": 0.30288304390491544
+      },
+      {
+        "q": "Does the comment use capital letters or excessive punctuation for emphasis?",
+        "w": -0.1151171412830802
+      },
+      {
+        "q": "Does the comment mention a political figure or party?",
+        "w": -0.01340717186845097
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "civil": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.66,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.051559200000000006,
+      "mean_output_tokens": 23.998,
+      "p50_ms": 1261.5164210437797,
+      "p95_ms": 1707.4757407623108
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.64,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.920724,
+      "mean_output_tokens": 12.952,
+      "p50_ms": 1314.8357019817922,
+      "p95_ms": 2585.458550642941
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.684,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 1.946928,
+      "mean_output_tokens": 18.226,
+      "p50_ms": 1367.7898090099916,
+      "p95_ms": 2013.7229758111057
+    }
+  },
+  "eurosat": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.524,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.060937,
+      "mean_output_tokens": 14.074
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.51,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 1.21036,
+      "mean_output_tokens": 13.236
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.498,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 2.4264,
+      "mean_output_tokens": 13.52
+    }
+  },
+  "amazon": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.974,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.047383800000000004,
+      "mean_output_tokens": 11.0
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.982,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.947676,
+      "mean_output_tokens": 11.0
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.98,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 1.895352,
+      "mean_output_tokens": 11.0
+    }
+  },
+  "banking": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.93,
+      "n": 400,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.06798599999999999,
+      "mean_output_tokens": 16.4425
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.94,
+      "n": 400,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 1.3592199999999999,
+      "mean_output_tokens": 16.3925
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.945,
+      "n": 400,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 2.79674,
+      "mean_output_tokens": 20.3075
+    }
+  },
+  "fashion": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.558,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.066264,
+      "mean_output_tokens": 30.528
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.782,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 1.1538,
+      "mean_output_tokens": 13.38
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.768,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 2.30788,
+      "mean_output_tokens": 13.394
+    }
+  },
+  "beans": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.7586206896551724,
+      "n": 261,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.10202183908045977,
+      "mean_output_tokens": 67.64367816091954
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.6436781609195402,
+      "n": 261,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 1.5213946360153257,
+      "mean_output_tokens": 15.739463601532567
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.7049808429118773,
+      "n": 261,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 3.0443218390804603,
+      "mean_output_tokens": 15.816091954022989
+    }
+  },
+  "goemotions": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.4895833333333333,
+      "n": 480,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.05001229166666667,
+      "mean_output_tokens": 12.65625
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.50625,
+      "n": 480,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.9990583333333333,
+      "mean_output_tokens": 12.5375
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.50625,
+      "n": 480,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 2.107241666666667,
+      "mean_output_tokens": 17.99375
+    }
+  },
+  "hatespeech": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.64,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.05436,
+      "mean_output_tokens": 34.436
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.66,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.8698,
+      "mean_output_tokens": 12.696
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.634,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 2.42912,
+      "mean_output_tokens": 47.172
+    }
+  },
+  "argq": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.642,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.0628694,
+      "mean_output_tokens": 50.952
+    },
+    "claude-sonnet-5-5": {
+      "accuracy": 0.682,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 0.847868,
+      "mean_output_tokens": 10.0
+    },
+    "claude-opus-5-5": {
+      "accuracy": 0.708,
+      "n": 500,
+      "refusals": 0,
+      "errors": 0,
+      "usd_per_1k": 1.734336,
+      "mean_output_tokens": 11.93
+    }
+  }
+}

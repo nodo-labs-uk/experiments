@@ -1,0 +1,118 @@
+{
+  "civil": {
+    "claude-haiku-5-5": {
+      "scores_lr": 0.67,
+      "scores_argmax": 0.664,
+      "one_shot": 0.674,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 0.055151200000000004,
+      "usd_per_1k_one_shot": 0.058869200000000003
+    },
+    "claude-sonnet-5-5": {
+      "scores_lr": 0.65,
+      "scores_argmax": 0.674,
+      "one_shot": 0.666,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 1.030524,
+      "usd_per_1k_one_shot": 1.172284
+    },
+    "claude-opus-5-5": {
+      "scores_lr": 0.694,
+      "scores_argmax": 0.682,
+      "one_shot": 0.684,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 2.068328,
+      "usd_per_1k_one_shot": 2.392688
+    }
+  },
+  "goemotions": {
+    "claude-haiku-5-5": {
+      "scores_lr": 0.5166666666666667,
+      "scores_argmax": 0.4791666666666667,
+      "one_shot": 0.4979166666666667,
+      "train_size": 120,
+      "refusals": 0,
+      "usd_per_1k_scores": 0.08147375,
+      "usd_per_1k_one_shot": 0.07656333333333334
+    },
+    "claude-sonnet-5-5": {
+      "scores_lr": 0.5041666666666667,
+      "scores_argmax": 0.46875,
+      "one_shot": 0.50625,
+      "train_size": 120,
+      "refusals": 0,
+      "usd_per_1k_scores": 1.5516833333333335,
+      "usd_per_1k_one_shot": 1.5270375
+    },
+    "claude-opus-5-5": {
+      "scores_lr": 0.5166666666666667,
+      "scores_argmax": 0.4625,
+      "one_shot": 0.525,
+      "train_size": 120,
+      "refusals": 0,
+      "usd_per_1k_scores": 3.105491666666667,
+      "usd_per_1k_one_shot": 3.1052833333333334
+    }
+  },
+  "hatespeech": {
+    "claude-haiku-5-5": {
+      "scores_lr": 0.674,
+      "scores_argmax": 0.674,
+      "one_shot": 0.63,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 0.074324,
+      "usd_per_1k_one_shot": 0.058638
+    },
+    "claude-sonnet-5-5": {
+      "scores_lr": 0.656,
+      "scores_argmax": 0.656,
+      "one_shot": 0.66,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 0.9809199999999999,
+      "usd_per_1k_one_shot": 1.03876
+    },
+    "claude-opus-5-5": {
+      "scores_lr": 0.642,
+      "scores_argmax": 0.65,
+      "one_shot": 0.624,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 2.34128,
+      "usd_per_1k_one_shot": 2.59864
+    }
+  },
+  "argq": {
+    "claude-haiku-5-5": {
+      "scores_lr": 0.672,
+      "scores_argmax": 0.672,
+      "one_shot": 0.67,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 0.0938564,
+      "usd_per_1k_one_shot": 0.0556714
+    },
+    "claude-sonnet-5-5": {
+      "scores_lr": 0.67,
+      "scores_argmax": 0.672,
+      "one_shot": 0.676,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 0.913868,
+      "usd_per_1k_one_shot": 1.107868
+    },
+    "claude-opus-5-5": {
+      "scores_lr": 0.714,
+      "scores_argmax": 0.714,
+      "one_shot": 0.69,
+      "train_size": 100,
+      "refusals": 0,
+      "usd_per_1k_scores": 1.860656,
+      "usd_per_1k_one_shot": 2.260976
+    }
+  }
+}

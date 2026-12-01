@@ -1,0 +1,92 @@
+[
+  {
+    "method": "TF-IDF + LR",
+    "test_acc": 0.566,
+    "fit_s": 0.01923479896504432,
+    "p50_ms": 0.3110220131929964,
+    "p95_ms": 0.37182252854108805,
+    "usd_per_1k": 0.0,
+    "note": ""
+  },
+  {
+    "method": "BGE-M3 + LR",
+    "test_acc": 0.648,
+    "fit_s": 0.00637430400820449,
+    "p50_ms": 132.2486799908802,
+    "p95_ms": 352.2919216658918,
+    "usd_per_1k": null,
+    "note": "embedding price not measured"
+  },
+  {
+    "method": "BGE-M3 + MLP",
+    "test_acc": 0.634,
+    "fit_s": 0.9932440939592198,
+    "p50_ms": 132.2486799908802,
+    "p95_ms": 352.2919216658918,
+    "usd_per_1k": null,
+    "note": "embedding price not measured"
+  },
+  {
+    "method": "clef-flash, 1 direct question",
+    "test_acc": 0.812,
+    "fit_s": 0.0,
+    "p50_ms": 102.57818052195944,
+    "p95_ms": 143.53640170884316,
+    "usd_per_1k": 0.00898168,
+    "note": "threshold 0.67"
+  },
+  {
+    "method": "clef-flash bottleneck (16 q) + LR",
+    "test_acc": 0.814,
+    "fit_s": 0.0045685479999519885,
+    "p50_ms": 141.77177549572662,
+    "p95_ms": 235.9471369185485,
+    "usd_per_1k": 0.06423367999999999,
+    "note": "question search took 277s"
+  },
+  {
+    "method": "clef-flash bottleneck (16 q) + MLP",
+    "test_acc": 0.762,
+    "fit_s": 0.02982179296668619,
+    "p50_ms": 141.77177549572662,
+    "p95_ms": 235.9471369185485,
+    "usd_per_1k": 0.06423367999999999,
+    "note": "question search took 277s"
+  },
+  {
+    "method": "clef, 1 direct question",
+    "test_acc": 0.742,
+    "fit_s": 0.0,
+    "p50_ms": 193.1713484809734,
+    "p95_ms": 340.1705122931161,
+    "usd_per_1k": 0.056726399999999996,
+    "note": "threshold 0.95"
+  },
+  {
+    "method": "clef bottleneck (16 q) + LR",
+    "test_acc": 0.774,
+    "fit_s": 0.008552084967959672,
+    "p50_ms": 258.00482751219533,
+    "p95_ms": 718.2928456633816,
+    "usd_per_1k": 0.40568639999999995,
+    "note": "questions searched with clef-flash"
+  },
+  {
+    "method": "clef bottleneck (16 q) + MLP",
+    "test_acc": 0.754,
+    "fit_s": 0.015248242998495698,
+    "p50_ms": 258.00482751219533,
+    "p95_ms": 718.2928456633816,
+    "usd_per_1k": 0.40568639999999995,
+    "note": "questions searched with clef-flash"
+  },
+  {
+    "method": "Claude Haiku 5.5, direct (low effort)",
+    "test_acc": 0.654,
+    "fit_s": 0.0,
+    "p50_ms": 512.7663349849172,
+    "p95_ms": 831.1584450653754,
+    "usd_per_1k": 0.0243162,
+    "note": "0 refusals counted wrong"
+  }
+]

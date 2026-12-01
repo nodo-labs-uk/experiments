@@ -1,0 +1,99 @@
+# Questions as features
+
+Code and results for the Nodo Labs post [Hand-crafted features are back, and an LLM writes them](https://nodolabs.co.uk/blog/cloudflare-decision-models).
+
+We build classifiers from a decision model's answers to yes/no questions:
+
+1. An LLM writes about 20 yes/no questions for a task, such as "does the comment use profanity?".
+2. Cloudflare's [Clef-flash](https://blog.cloudflare.com/clef-decision-models/) answers them for each item and returns a probability for each one.
+3. The probabilities are the item's embedding. Logistic regression learns from labelled examples how much each answer counts.
+
+We compare this with Clef-flash asked the task question directly, standard embeddings (BGE-M3 and EmbeddingGemma-2) with logistic regression, TF-IDF or colour histograms with logistic regression, and Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, on nine public datasets.
+
+## Results
+
+Test accuracy in %. Cells list the training sizes from smallest to largest.
+
+| Dataset (training sizes) | Clef zero-shot | Clef questions + LR | Questions + direct answer + LR | Embeddings + LR | TF-IDF or colour + LR | Best Claude zero-shot |
+|---|---|---|---|---|---|---|
+| Civil Comments (100/400/1600/6400) | 80.0 | 80.6 / 82.6 / 82.8 / 82.8 | 80.8 / 82.4 / 83.2 / 82.8 | 60.4 / 64.2 / 69.0 / 71.0 | 51.8 / 59.0 / 62.2 / 66.2 | 68.4 (Opus) |
+| EuroSAT (100/400/1600) | 61.4 | 83.8 / 85.4 / 89.0 | 86.4 / 88.6 / 90.2 | 82.8 / 87.6 / 91.4 | 43.4 / 50.4 / 59.0 | 52.4 (Haiku) |
+| Amazon polarity (100/400/1600) | 97.6 | 97.0 / 97.8 / 97.8 | 97.4 / 97.6 / 97.6 | 93.6 / 93.8 / 94.0 | 76.8 / 80.2 / 86.2 | 98.2 (Sonnet) |
+| Banking77, 10 card intents (100/300/600) | 96.2 | 94.5 / 94.2 / 94.2 | 96.2 / 96.2 / 96.0 | 90.2 / 92.8 / 92.0 | 69.8 / 85.8 / 90.2 | 94.5 (Opus) |
+| Fashion-MNIST (100/400/1600) | 77.6 | 82.0 / 84.4 / 84.4 | 83.2 / 85.2 / 86.0 | 72.4 / 78.6 / 81.4 | 24.8 / 31.2 / 33.4 | 78.2 (Sonnet) |
+| Beans (90/360/900) | 70.9 | 96.2 / 96.6 / 96.6 | 93.5 / 95.4 / 95.4 | 86.6 / 91.2 / 92.3 | 58.6 / 65.9 / 67.8 | 75.9 (Haiku) |
+| GoEmotions, 6 negative emotions (120/480/1800) | 65.0 | 53.3 / 58.1 / 60.2 | 63.7 / 65.6 / 65.8 | 51.2 / 52.5 / 57.1 | 31.7 / 40.8 / 49.6 | 50.6 (Sonnet) |
+| Measuring Hate Speech (100/400/1600) | 60.4 | 66.6 / 70.0 / 72.4 | 69.4 / 70.8 / 72.4 | 61.4 / 63.0 / 67.4 | 55.4 / 61.4 / 64.4 | 66.0 (Sonnet) |
+| IBM Argument Quality (100/400/1600) | 61.4 | 63.6 / 61.8 / 63.4 | 63.6 / 63.6 / 64.6 | 49.4 / 60.0 / 64.8 | 54.8 / 51.0 / 57.8 | 70.8 (Opus) |
+
+The calibrated Claude results (a classifier fitted to 0-100 scores, and one example per class) are in `results/claude_cal.json`. `uv run python summary.py` prints this table from the results files and caches.
+
+Read the results with these caveats in mind:
+
+- Each dataset has one fixed test set of 260 to 500 items. Differences under about 4 points can be noise (about 5 on Beans).
+- The fair control for "do the extra questions help?" is Clef-flash's direct answer fed to logistic regression ("Clef-flash choice probabilities + LR" in the results files), not zero-shot.
+- In Civil Comments, every negative example is borderline: 10% to 50% of raters flagged it. Clearly polite comments are left out.
+- We chose the three extra crowd-labelled datasets (hate speech, argument quality, emotions) after the Civil Comments result, to see whether it held.
+
+## Running it
+
+You need Python 3.15 and [uv](https://docs.astral.sh/uv/).
+
+```bash
+uv sync
+uv run python download_data.py   # about 450 MB of public datasets into data/
+```
+
+The Clef and Claude answers are cached in `data/*_cache.jsonl`, so every script reruns from the cache without calling Clef or Claude. Only the embeddings are not included: the scripts fetch them again from Workers AI, which costs a few cents.
+
+To call the APIs, set these in the environment or in a `.env` file:
+
+```
+CLOUDFLARE_ACCOUNT_ID=...
+CLOUDFLARE_AI_TOKEN=...   # a Workers AI token with Read and Edit permission
+ANTHROPIC_API_KEY=...     # only for the Claude baselines
+```
+
+Run the scripts in this order:
+
+| Script | What it does | Writes |
+|---|---|---|
+| `cbm.py` | Writes and rewrites the Civil Comments questions, keeping a change only if cross-validated training accuracy improves | `results/run.json` |
+| `compare.py` | Civil Comments baselines, latency and cost | `results/compare.json` |
+| `curve.py` | Civil Comments learning curve, 100 to 6,400 training comments | `results/curve.json` |
+| `eurosat.py` | EuroSAT | `results/eurosat.json` |
+| `more.py` | The other seven datasets (pass names to run only some) | `results/more.json` |
+| `claude_zero.py` | Claude zero-shot on all nine test sets | `results/claude.json` |
+| `claude_calibrated.py` | Claude with a fitted classifier and one-shot, on the four crowd-labelled sets | `results/claude_cal.json` |
+| `summary.py` | Prints the table above | |
+| `viz_embeddings.py`, `gif_data.py`, `make_gif.py`, `example_images.py`, `examples.py` | Data and figures for the blog post | |
+
+`common.py` holds the data loading, the Workers AI and Claude clients, and the caches. `logs/` has the console output from our runs.
+
+Running everything from scratch, without the caches, cost us about $2 of Workers AI usage and about $30 of Claude usage, most of it for Opus.
+
+## Datasets
+
+| Dataset | Licence | Paper |
+|---|---|---|
+| [Civil Comments](https://huggingface.co/datasets/google/civil_comments) | CC0 | [Borkan et al., 2019](https://arxiv.org/abs/1903.04561) |
+| [Measuring Hate Speech](https://huggingface.co/datasets/ucberkeley-dlab/measuring-hate-speech) | CC BY 4.0 | [Kennedy et al., 2020](https://arxiv.org/abs/2009.10277) |
+| [IBM Argument Quality 30k](https://huggingface.co/datasets/ibm-research/argument_quality_ranking_30k) | CC BY 3.0 | [Gretz et al., 2020](https://arxiv.org/abs/1911.11408) |
+| [GoEmotions](https://huggingface.co/datasets/google-research-datasets/go_emotions) | Apache 2.0 | [Demszky et al., 2020](https://arxiv.org/abs/2005.00547) |
+| [Amazon polarity](https://huggingface.co/datasets/fancyzhx/amazon_polarity) | Apache 2.0 | [Zhang et al., 2015](https://arxiv.org/abs/1509.01626) |
+| [Banking77](https://huggingface.co/datasets/PolyAI/banking77) | CC BY 4.0 | [Casanueva et al., 2020](https://arxiv.org/abs/2003.04807) |
+| [EuroSAT RGB](https://huggingface.co/datasets/timm/eurosat-rgb) | MIT | [Helber et al., 2019](https://arxiv.org/abs/1709.00029) |
+| [Fashion-MNIST](https://huggingface.co/datasets/zalando-datasets/fashion_mnist) | MIT | [Xiao et al., 2017](https://arxiv.org/abs/1708.07747) |
+| [Beans](https://huggingface.co/datasets/AI-Lab-Makerere/beans) | MIT | [Makerere AI Lab](https://github.com/AI-Lab-Makerere/ibean) |
+
+## Background
+
+The method is a concept bottleneck ([Koh et al., 2020](https://arxiv.org/abs/2007.04612)). [Ludan et al., 2023](https://arxiv.org/abs/2310.19660) applied it to text with GPT-4 answering the questions. A decision model like Clef makes each answer cheap and fast.
+
+## How this was made
+
+Claude (Anthropic's model, working in Claude Code) wrote and ran this code. The Nodo Labs team chose what to test and reviewed the results. A second Claude agent reviewed the code for data leakage and checked the numbers against the results files.
+
+## Licence
+
+The code is MIT-licensed (see `LICENSE`). The datasets keep their own licences, listed above.

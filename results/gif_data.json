@@ -1,0 +1,117 @@
+{
+  "text": "damn that is spot on, it would be hilarious if it weren't so true",
+  "label": "toxic",
+  "questions": [
+    {
+      "q": "Does the comment use profanity or strong language?",
+      "p": 0.9
+    },
+    {
+      "q": "Is the language used in the comment formal or informal?",
+      "p": 0.11
+    },
+    {
+      "q": "Does the comment contain a personal attack or insult?",
+      "p": 0.12
+    },
+    {
+      "q": "Is the comment brief and to the point, or is it lengthy and rambling?",
+      "p": 0.77
+    },
+    {
+      "q": "Does the comment contain a generalization or stereotype?",
+      "p": 0.04
+    },
+    {
+      "q": "Does the comment express a strong emotion such as anger or frustration?",
+      "p": 0.4
+    },
+    {
+      "q": "Is the comment attempting to provoke a reaction or argument?",
+      "p": 0.09
+    },
+    {
+      "q": "Is the comment discussing a current event or news story?",
+      "p": 0.02
+    },
+    {
+      "q": "Is the comment discussing a sensitive topic such as race or religion?",
+      "p": 0.01
+    },
+    {
+      "q": "Does the comment use rhetorical questions or mocking tone?",
+      "p": 0.07
+    },
+    {
+      "q": "Is the tone of the comment sarcastic?",
+      "p": 0.17
+    },
+    {
+      "q": "Does the comment contain the word 'hate'?",
+      "p": 0.01
+    },
+    {
+      "q": "Is the comment directed at a specific individual or group?",
+      "p": 0.01
+    },
+    {
+      "q": "Is the comment responding to a previous comment or statement?",
+      "p": 0.5
+    },
+    {
+      "q": "Does the comment use capital letters or excessive punctuation for emphasis?",
+      "p": 0.03
+    },
+    {
+      "q": "Does the comment mention a political figure or party?",
+      "p": 0.01
+    }
+  ],
+  "questions_lr_p_toxic": 0.63,
+  "embedding_first": [
+    -0.009,
+    0.029,
+    -0.026,
+    -0.009,
+    -0.034,
+    -0.052,
+    0.054,
+    -0.0,
+    0.007,
+    0.016,
+    -0.019,
+    -0.012,
+    -0.007,
+    -0.047,
+    0.003,
+    -0.039,
+    0.037,
+    -0.015,
+    -0.032,
+    -0.009,
+    -0.06,
+    -0.024,
+    -0.042,
+    0.015,
+    -0.026,
+    0.063,
+    0.005,
+    0.031,
+    -0.023,
+    -0.045,
+    -0.007,
+    -0.013,
+    0.017,
+    -0.03,
+    -0.009,
+    -0.012,
+    -0.018,
+    0.028,
+    -0.001,
+    -0.017
+  ],
+  "embedding_dims": 1024,
+  "embedding_lr_p_toxic": 0.57,
+  "clef_direct_p": 0.81,
+  "opus": "not_toxic"
+}

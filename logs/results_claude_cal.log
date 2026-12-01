@@ -1,0 +1,12 @@
+civil      claude-haiku-5-5   scores+LR 0.670  scores argmax 0.664  one-shot 0.674  refusals 0
+civil      claude-sonnet-5-5  scores+LR 0.650  scores argmax 0.674  one-shot 0.666  refusals 0
+civil      claude-opus-5-5    scores+LR 0.694  scores argmax 0.682  one-shot 0.684  refusals 0
+goemotions claude-haiku-5-5   scores+LR 0.517  scores argmax 0.479  one-shot 0.498  refusals 0
+goemotions claude-sonnet-5-5  scores+LR 0.504  scores argmax 0.469  one-shot 0.506  refusals 0
+goemotions claude-opus-5-5    scores+LR 0.517  scores argmax 0.463  one-shot 0.525  refusals 0
+hatespeech claude-haiku-5-5   scores+LR 0.674  scores argmax 0.674  one-shot 0.630  refusals 0
+hatespeech claude-sonnet-5-5  scores+LR 0.656  scores argmax 0.656  one-shot 0.660  refusals 0
+hatespeech claude-opus-5-5    scores+LR 0.642  scores argmax 0.650  one-shot 0.624  refusals 0
+argq       claude-haiku-5-5   scores+LR 0.672  scores argmax 0.672  one-shot 0.670  refusals 0
+argq       claude-sonnet-5-5  scores+LR 0.670  scores argmax 0.672  one-shot 0.676  refusals 0
+argq       claude-opus-5-5    scores+LR 0.714  scores argmax 0.714  one-shot 0.690  refusals 0
