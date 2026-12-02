@@ -1,6 +1,6 @@
 # Questions as features
 
-Code and results for the Nodo Labs post [The sweet lesson: with little data, hand-crafted features beat embeddings](https://nodolabs.co.uk/blog/cloudflare-decision-models).
+Code and results for the Nodo Labs post [With little data, hand-crafted features beat embeddings](https://nodolabs.co.uk/blog/cloudflare-decision-models).
 
 We build classifiers from a decision model's answers to yes/no questions:
 
