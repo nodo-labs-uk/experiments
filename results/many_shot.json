@@ -1,0 +1,63 @@
+{
+  "civil": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.664,
+      "n": 500,
+      "shots": 100,
+      "errors": 0,
+      "usd": 0.066830445
+    },
+    "gpt-6-luna": {
+      "accuracy": 0.658,
+      "n": 500,
+      "shots": 100,
+      "errors": 0,
+      "usd": 0.0482471
+    }
+  },
+  "amazon": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.976,
+      "n": 500,
+      "shots": 100,
+      "errors": 0,
+      "usd": 0.088087085
+    }
+  },
+  "banking": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.935,
+      "n": 400,
+      "shots": 100,
+      "errors": 0,
+      "usd": 0.0208148
+    }
+  },
+  "goemotions": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.50625,
+      "n": 480,
+      "shots": 120,
+      "errors": 0,
+      "usd": 0.03026837
+    }
+  },
+  "hatespeech": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.672,
+      "n": 500,
+      "shots": 100,
+      "errors": 0,
+      "usd": 0.041114790000000005
+    }
+  },
+  "argq": {
+    "claude-haiku-5-5": {
+      "accuracy": 0.642,
+      "n": 500,
+      "shots": 100,
+      "errors": 0,
+      "usd": 0.03763258
+    }
+  }
+}

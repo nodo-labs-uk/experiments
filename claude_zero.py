@@ -65,7 +65,9 @@ async def call(client: anthropic.AsyncAnthropic, model: str, system: str, row, s
             parsed = json.loads(text)
         except json.JSONDecodeError:
             parsed = None
-    return {"out_json": parsed, "refusal": r.stop_reason == "refusal", "in": r.usage.input_tokens, "out": r.usage.output_tokens, "dt": time.perf_counter() - t0}
+    return {"out_json": parsed, "refusal": r.stop_reason == "refusal", "in": r.usage.input_tokens, "out": r.usage.output_tokens,
+            "cache_read": r.usage.cache_read_input_tokens or 0, "cache_write": r.usage.cache_creation_input_tokens or 0,
+            "dt": time.perf_counter() - t0}
 
 
 class Runner:

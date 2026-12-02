@@ -1,0 +1,75 @@
+{
+  "civil": {
+    "model": "text-embedding-3-large",
+    "test_size": 500,
+    "accuracy": {
+      "100": 0.572,
+      "400": 0.64,
+      "1600": 0.688,
+      "6400": 0.74
+    },
+    "usage": {
+      "tokens": 475096
+    }
+  },
+  "amazon": {
+    "model": "text-embedding-3-large",
+    "test_size": 500,
+    "accuracy": {
+      "100": 0.954,
+      "400": 0.968,
+      "1600": 0.97
+    },
+    "usage": {
+      "tokens": 205462
+    }
+  },
+  "banking": {
+    "model": "text-embedding-3-large",
+    "test_size": 400,
+    "accuracy": {
+      "100": 0.94,
+      "300": 0.935,
+      "600": 0.945
+    },
+    "usage": {
+      "tokens": 13125
+    }
+  },
+  "goemotions": {
+    "model": "text-embedding-3-large",
+    "test_size": 480,
+    "accuracy": {
+      "120": 0.4895833333333333,
+      "480": 0.56875,
+      "1800": 0.6083333333333333
+    },
+    "usage": {
+      "tokens": 38634
+    }
+  },
+  "hatespeech": {
+    "model": "text-embedding-3-large",
+    "test_size": 500,
+    "accuracy": {
+      "100": 0.66,
+      "400": 0.696,
+      "1600": 0.766
+    },
+    "usage": {
+      "tokens": 66912
+    }
+  },
+  "argq": {
+    "model": "text-embedding-3-large",
+    "test_size": 500,
+    "accuracy": {
+      "100": 0.498,
+      "400": 0.596,
+      "1600": 0.662
+    },
+    "usage": {
+      "tokens": 66008
+    }
+  }
+}

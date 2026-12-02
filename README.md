@@ -8,7 +8,7 @@ We build classifiers from a decision model's answers to yes/no questions:
 2. Cloudflare's [Clef-flash](https://blog.cloudflare.com/clef-decision-models/) answers them for each item and returns a probability for each one.
 3. The probabilities are the item's embedding. Logistic regression learns from labelled examples how much each answer counts.
 
-We compare this with Clef-flash asked the task question directly, standard embeddings (BGE-M3 and EmbeddingGemma-2) with logistic regression, TF-IDF or colour histograms with logistic regression, and Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, on nine public datasets.
+We compare this with Clef-flash asked the task question directly, standard embeddings (BGE-M3 and EmbeddingGemma-2, plus OpenAI text-embedding-3-large on the text datasets) with logistic regression, TF-IDF or colour histograms with logistic regression, Claude Haiku 5.5, Sonnet 5.5 and Opus 5.5, and OpenAI gpt-6-luna and gpt-6.2-sol, on nine public datasets.
 
 ## Results
 
@@ -25,6 +25,10 @@ Test accuracy in %. Cells list the training sizes from smallest to largest.
 | GoEmotions, 6 negative emotions (120/480/1800) | 65.0 | 53.3 / 58.1 / 60.2 | 63.7 / 65.6 / 65.8 | 51.2 / 52.5 / 57.1 | 31.7 / 40.8 / 49.6 | 50.6 (Sonnet) |
 | Measuring Hate Speech (100/400/1600) | 60.4 | 66.6 / 70.0 / 72.4 | 69.4 / 70.8 / 72.4 | 61.4 / 63.0 / 67.4 | 55.4 / 61.4 / 64.4 | 66.0 (Sonnet) |
 | IBM Argument Quality (100/400/1600) | 61.4 | 63.6 / 61.8 / 63.4 | 63.6 / 63.6 / 64.6 | 49.4 / 60.0 / 64.8 | 54.8 / 51.0 / 57.8 | 70.8 (Opus) |
+
+OpenAI text-embedding-3-large + LR on the six text datasets is in `results/openai.json`. With the smallest training set it is below the best Clef-flash classifier on all six; with the largest it passes it on hate speech (76.6 against 72.4) and argument quality (66.2 against 64.6), and stays 9 points behind on Civil Comments (74.0 against 82.8).
+
+OpenAI gpt-6-luna and gpt-6.2-sol zero-shot are in `results/openai_zero.json`. gpt-6.2-sol scored 75.4 on EuroSAT, 76.0 on Fashion-MNIST and 88.1 on Beans; on text both were close to Claude. `results/many_shot.json` has LLMs given the smallest training set (100 examples, 120 for GoEmotions) in the prompt: Haiku on the six text datasets, and gpt-6-luna on Civil Comments only. The examples moved Haiku by 3.2 points at most. The OpenAI credit ran out before the rest of the GPT many-shot runs; the gpt-6.2-sol many-shot calls also missed the prompt cache, which made them expensive.
 
 The calibrated Claude results (a classifier fitted to 0-100 scores, and one example per class) are in `results/claude_cal.json`. `uv run python summary.py` prints this table from the results files and caches.
 
@@ -52,6 +56,7 @@ To call the APIs, set these in the environment or in a `.env` file:
 CLOUDFLARE_ACCOUNT_ID=...
 CLOUDFLARE_AI_TOKEN=...   # a Workers AI token with Read and Edit permission
 ANTHROPIC_API_KEY=...     # only for the Claude baselines
+OPENAI_API_KEY=...        # only for openai_embed.py, openai_zero.py and many_shot.py
 ```
 
 Run the scripts in this order:
@@ -65,6 +70,9 @@ Run the scripts in this order:
 | `more.py` | The other seven datasets (pass names to run only some) | `results/more.json` |
 | `claude_zero.py` | Claude zero-shot on all nine test sets | `results/claude.json` |
 | `claude_calibrated.py` | Claude with a fitted classifier and one-shot, on the four crowd-labelled sets | `results/claude_cal.json` |
+| `openai_embed.py` | OpenAI text-embedding-3-large + LR on the six text datasets | `results/openai.json` |
+| `openai_zero.py` | OpenAI gpt-6-luna and gpt-6.2-sol zero-shot on all nine test sets | `results/openai_zero.json` |
+| `many_shot.py` | Haiku and GPT with the smallest training set in the prompt, text datasets | `results/many_shot.json` |
 | `summary.py` | Prints the table above | |
 | `viz_embeddings.py`, `gif_data.py`, `make_gif.py`, `example_images.py`, `examples.py` | Data and figures for the blog post | |
 

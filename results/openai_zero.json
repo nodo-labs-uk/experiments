@@ -1,0 +1,128 @@
+{
+  "civil": {
+    "gpt-6-luna": {
+      "accuracy": 0.676,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.0202594
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.68,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.230098
+    }
+  },
+  "eurosat": {
+    "gpt-6-luna": {
+      "accuracy": 0.428,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.039616
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.754,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.28725
+    }
+  },
+  "amazon": {
+    "gpt-6-luna": {
+      "accuracy": 0.972,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.0132154
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.974,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.247938
+    }
+  },
+  "banking": {
+    "gpt-6-luna": {
+      "accuracy": 0.9175,
+      "n": 400,
+      "errors": 0,
+      "usd": 0.0180259
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.9475,
+      "n": 400,
+      "errors": 0,
+      "usd": 0.291598
+    }
+  },
+  "goemotions": {
+    "gpt-6-luna": {
+      "accuracy": 0.49583333333333335,
+      "n": 480,
+      "errors": 0,
+      "usd": 0.0234289
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.5020833333333333,
+      "n": 480,
+      "errors": 0,
+      "usd": 0.227228
+    }
+  },
+  "hatespeech": {
+    "gpt-6-luna": {
+      "accuracy": 0.612,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.0260255
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.636,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.22322
+    }
+  },
+  "argq": {
+    "gpt-6-luna": {
+      "accuracy": 0.62,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.0184232
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.642,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.220254
+    }
+  },
+  "fashion": {
+    "gpt-6-luna": {
+      "accuracy": 0.658,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.041876
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.76,
+      "n": 500,
+      "errors": 0,
+      "usd": 0.28054
+    }
+  },
+  "beans": {
+    "gpt-6-luna": {
+      "accuracy": 0.7931034482758621,
+      "n": 261,
+      "errors": 0,
+      "usd": 0.022862800000000003
+    },
+    "gpt-6.2-sol": {
+      "accuracy": 0.8812260536398467,
+      "n": 261,
+      "errors": 0,
+      "usd": 0.264796
+    }
+  }
+}
