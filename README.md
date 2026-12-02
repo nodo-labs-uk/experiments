@@ -73,6 +73,7 @@ Run the scripts in this order:
 | `openai_embed.py` | OpenAI text-embedding-3-large + LR on the six text datasets | `results/openai.json` |
 | `openai_zero.py` | OpenAI gpt-6-luna and gpt-6.2-sol zero-shot on all nine test sets | `results/openai_zero.json` |
 | `many_shot.py` | Haiku and GPT with the smallest training set in the prompt, text datasets | `results/many_shot.json` |
+| `question_count.py` | Accuracy with 1 to 16 questions (chosen on training data, or random) and with pretrained embeddings cut to their first principal components; runs from the caches | `results/question_count.json` |
 | `summary.py` | Prints the table above | |
 | `viz_embeddings.py`, `gif_data.py`, `make_gif.py`, `example_images.py`, `examples.py` | Data and figures for the blog post | |
 
