@@ -1,0 +1,73 @@
+{
+  "nearest": [
+    "Tokyo",
+    "Kyoto",
+    "Osaka"
+  ],
+  "rows": [
+    {
+      "q": "Is it associated with Europe?",
+      "Paris": 0.95,
+      "France": 0.97,
+      "Japan": 0.01,
+      "Tokyo": 0.01,
+      "result": -0.01
+    },
+    {
+      "q": "Is it associated with France?",
+      "Paris": 0.95,
+      "France": 0.95,
+      "Japan": 0.01,
+      "Tokyo": 0.01,
+      "result": 0.02
+    },
+    {
+      "q": "Is it associated with the French language?",
+      "Paris": 0.97,
+      "France": 0.97,
+      "Japan": 0.01,
+      "Tokyo": 0.02,
+      "result": 0.01
+    },
+    {
+      "q": "Is it associated with wine?",
+      "Paris": 0.89,
+      "France": 0.92,
+      "Japan": 0.07,
+      "Tokyo": 0.1,
+      "result": 0.04
+    },
+    {
+      "q": "Is it associated with Asia?",
+      "Paris": 0.01,
+      "France": 0.01,
+      "Japan": 0.98,
+      "Tokyo": 0.97,
+      "result": 0.97
+    },
+    {
+      "q": "Is it associated with Japan?",
+      "Paris": 0.01,
+      "France": 0.01,
+      "Japan": 0.97,
+      "Tokyo": 0.97,
+      "result": 0.97
+    },
+    {
+      "q": "Is it associated with rice?",
+      "Paris": 0.03,
+      "France": 0.05,
+      "Japan": 0.92,
+      "Tokyo": 0.74,
+      "result": 0.9
+    },
+    {
+      "q": "Is it associated with big cities?",
+      "Paris": 0.95,
+      "France": 0.84,
+      "Japan": 0.86,
+      "Tokyo": 0.96,
+      "result": 0.97
+    }
+  ]
+}

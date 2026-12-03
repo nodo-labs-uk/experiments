@@ -105,7 +105,7 @@ Run the scripts in this order:
 | `summary.py` | Prints the classification table above | |
 | `rag.py` | Search on SciFact with question embeddings, BGE-M3 and OpenAI, at 16 to 512 dimensions, and the questions behind example matches | `results/rag.json`, `results/rag_examples.json` |
 | `analogies.py` | Analogies and vector sums with question embeddings, BGE-M3 and OpenAI | `results/analogies.json` |
-| `viz_embeddings.py`, `gif_data.py`, `make_gif.py`, `example_images.py`, `examples.py` | Data and figures for the blog post | |
+| `viz_embeddings.py`, `gif_data.py`, `make_gif.py`, `gif_embedding_data.py`, `make_gif_embeddings.py`, `example_images.py`, `examples.py` | Data and figures for the blog post: `make_gif.py` draws the classification animation, `make_gif_embeddings.py` the search and arithmetic ones | `results/gif_data.json`, `results/gif_search.json`, `results/gif_arith.json` |
 
 `common.py` holds the data loading, the Workers AI and Claude clients, and the caches. `logs/` has the console output from our runs.
 

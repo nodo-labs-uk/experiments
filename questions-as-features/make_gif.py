@@ -299,11 +299,12 @@ def frame(kind, theme, t):
     return frame_wide(theme, t) if kind == "wide" else frame_phone(theme, t)
 
 
-def render(kind, theme):
+def render(kind, theme, frame_fn=frame, name="pipelines", length=6.6):
+    """Save frame_fn's animation as OUT/<name>-<kind>-<theme>.gif, plus its last frame as a PNG."""
     hold_end = 2.5
-    duration = 6.6 + hold_end
+    duration = length + hold_end
     n = int(duration * FPS)
-    frames = [frame(kind, theme, i / FPS) for i in range(n)]
+    frames = [frame_fn(kind, theme, i / FPS) for i in range(n)]
     palette_src = frames[-1].quantize(colors=64, method=Image.Quantize.MEDIANCUT)
     # Quantising shifts the background slightly, which shows as a box on the page. Set the most
     # common palette entry (the background) back to the exact page colour.
@@ -326,9 +327,9 @@ def render(kind, theme):
         nxt = keep[j + 1] if j + 1 < len(keep) else n
         out_dur.append(sum(durations[i:nxt]))
     OUT.mkdir(parents=True, exist_ok=True)
-    gif = OUT / f"pipelines-{kind}-{theme}.gif"
+    gif = OUT / f"{name}-{kind}-{theme}.gif"
     out_frames[0].save(gif, save_all=True, append_images=out_frames[1:], duration=out_dur, loop=0, optimize=True, disposal=1)
-    frames[-1].save(OUT / f"pipelines-{kind}-{theme}.png", optimize=True)
+    frames[-1].save(OUT / f"{name}-{kind}-{theme}.png", optimize=True)
     print(f"{gif.name}: {len(out_frames)} frames, {gif.stat().st_size / 1024:.0f} KB, {frames[-1].size}")
 
 

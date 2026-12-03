@@ -1,0 +1,84 @@
+{
+  "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+  "answers": [
+    {
+      "q": "Is it about breast cancer?",
+      "p": 0.97
+    },
+    {
+      "q": "Is it about cancer?",
+      "p": 0.95
+    },
+    {
+      "q": "Is it about the mammary gland?",
+      "p": 0.85
+    },
+    {
+      "q": "Is it about diagnostic tests or biomarkers?",
+      "p": 0.76
+    },
+    {
+      "q": "Is vitamin A or retinoic acid involved?",
+      "p": 0.66
+    },
+    {
+      "q": "Is it about women specifically?",
+      "p": 0.65
+    }
+  ],
+  "n_questions": 512,
+  "questions_top": {
+    "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+    "similarity": 0.73,
+    "relevant": true
+  },
+  "why": [
+    {
+      "q": "Is it about breast cancer?",
+      "claim": 0.97,
+      "abstract": 0.98
+    },
+    {
+      "q": "Is it about cancer?",
+      "claim": 0.95,
+      "abstract": 0.95
+    },
+    {
+      "q": "Is it about the mammary gland?",
+      "claim": 0.85,
+      "abstract": 0.97
+    }
+  ],
+  "openai_first": [
+    -0.045,
+    -0.015,
+    -0.021,
+    0.021,
+    0.023,
+    -0.044,
+    0.056,
+    -0.0,
+    0.017,
+    -0.009,
+    0.025,
+    0.012,
+    0.007,
+    -0.0,
+    -0.047,
+    0.017,
+    -0.006,
+    -0.011,
+    0.024,
+    -0.028,
+    -0.027,
+    -0.021,
+    0.01,
+    0.025
+  ],
+  "openai_dims": 3072,
+  "openai_top": {
+    "title": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+    "similarity": 0.72,
+    "relevant": true
+  }
+}
