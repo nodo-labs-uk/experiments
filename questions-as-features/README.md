@@ -1,6 +1,6 @@
 # Questions as features
 
-Code and results for the Nodo Labs post [Dense, interpretable embeddings from yes/no questions](https://nodolabs.co.uk/blog/cloudflare-decision-models).
+Code and results for the Nodo Labs post [Dense interpretable embeddings from decision models](https://nodolabs.co.uk/blog/cloudflare-decision-models).
 
 We build embeddings from a decision model's answers to yes/no questions, and test them for search, vector arithmetic and classification. For classification:
 
