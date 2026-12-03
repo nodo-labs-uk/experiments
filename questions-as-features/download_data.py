@@ -1,4 +1,4 @@
-"""Download the nine public datasets into data/ (about 450 MB). Run once before the experiment scripts."""
+"""Download the nine classification datasets and SciFact into data/ (about 460 MB). Run once before the experiment scripts."""
 
 import urllib.request
 from pathlib import Path
@@ -23,6 +23,9 @@ FILES = {
     "more/hatespeech.parquet": f"{HF}/ucberkeley-dlab/measuring-hate-speech/resolve/main/measuring-hate-speech.parquet",
     "more/argq_train.csv": f"{HF}/ibm-research/argument_quality_ranking_30k/resolve/main/train.csv",
     "more/argq_test.csv": f"{HF}/ibm-research/argument_quality_ranking_30k/resolve/main/test.csv",
+    "scifact_corpus.parquet": f"{HF}/BeIR/scifact/resolve/main/corpus/corpus-00000-of-00001.parquet",
+    "scifact_queries.parquet": f"{HF}/BeIR/scifact/resolve/main/queries/queries-00000-of-00001.parquet",
+    "scifact_qrels_test.tsv": f"{HF}/BeIR/scifact-qrels/resolve/main/test.tsv",
 }
 
 

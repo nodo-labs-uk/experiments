@@ -4,6 +4,7 @@ Data: Civil Comments (CC0), google/civil_comments validation split.
 """
 
 import asyncio
+import gzip
 import hashlib
 import json
 import os
@@ -100,6 +101,12 @@ class Clef:
         self.sem = asyncio.Semaphore(CONCURRENCY)
         self.cache: dict[tuple[int, str], float] = {}
         self.tokens = 0
+        # Caches over GitHub's 100 MB file limit are committed gzipped; new answers go to the plain file.
+        packed = self.cache_file.with_suffix(".jsonl.gz")
+        if packed.exists():
+            for line in gzip.open(packed, "rt"):
+                r = json.loads(line)
+                self.cache[(r["row"], r["q"])] = r["p"]
         if self.cache_file.exists():
             for line in self.cache_file.open():
                 r = json.loads(line)

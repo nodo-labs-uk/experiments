@@ -8,3 +8,6 @@ data/*.parquet
 data/eurosat/
 data/more/
 data/*.npz
+data/*.tsv
+# Over GitHub's file limit: committed as data/scifact_clef-flash_cache.jsonl.gz instead
+data/scifact_clef-flash_cache.jsonl

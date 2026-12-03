@@ -1,0 +1,326 @@
+{
+  "hits": [
+    {
+      "claim": "1/2000 in UK have abnormal PrP positivity.",
+      "top abstract": "Prevalent abnormal prion protein in human appendixes after bovine spongiform encephalopathy epizootic: large scale survey",
+      "similarity": 0.851,
+      "questions": [
+        {
+          "question": "Is it about prion diseases?",
+          "claim": 0.96,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is protein misfolding or aggregation involved?",
+          "claim": 0.96,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is it about the United Kingdom?",
+          "claim": 0.87,
+          "abstract": 0.94
+        },
+        {
+          "question": "Is it set in Europe?",
+          "claim": 0.87,
+          "abstract": 0.92
+        },
+        {
+          "question": "Is it about disease prevalence or incidence?",
+          "claim": 0.69,
+          "abstract": 0.86
+        }
+      ]
+    },
+    {
+      "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+      "top abstract": "ALDH1 is a marker of normal and malignant human mammary stem cells and a predictor of poor clinical outcome.",
+      "similarity": 0.725,
+      "questions": [
+        {
+          "question": "Is it about breast cancer?",
+          "claim": 0.97,
+          "abstract": 0.98
+        },
+        {
+          "question": "Is it about cancer?",
+          "claim": 0.95,
+          "abstract": 0.95
+        },
+        {
+          "question": "Is it about the mammary gland?",
+          "claim": 0.85,
+          "abstract": 0.97
+        },
+        {
+          "question": "Is it about diagnostic tests or biomarkers?",
+          "claim": 0.76,
+          "abstract": 0.69
+        },
+        {
+          "question": "Is it about women specifically?",
+          "claim": 0.65,
+          "abstract": 0.65
+        }
+      ]
+    },
+    {
+      "claim": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",
+      "top abstract": "Metformin reverses established lung fibrosis in a bleomycin model",
+      "similarity": 0.75,
+      "questions": [
+        {
+          "question": "Is it about the lung or airways?",
+          "claim": 0.96,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is AMPK involved?",
+          "claim": 0.95,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is it about tissue fibrosis?",
+          "claim": 0.92,
+          "abstract": 0.95
+        },
+        {
+          "question": "Are protein kinases involved?",
+          "claim": 0.89,
+          "abstract": 0.81
+        },
+        {
+          "question": "Is the extracellular matrix involved?",
+          "claim": 0.8,
+          "abstract": 0.79
+        }
+      ]
+    },
+    {
+      "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",
+      "top abstract": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+      "similarity": 0.924,
+      "questions": [
+        {
+          "question": "Is it about neurons?",
+          "claim": 0.97,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is it about induced pluripotent stem cells or cell reprogramming?",
+          "claim": 0.96,
+          "abstract": 0.95
+        },
+        {
+          "question": "Is protein phosphorylation involved?",
+          "claim": 0.95,
+          "abstract": 0.94
+        },
+        {
+          "question": "Is it about Alzheimer's disease or dementia?",
+          "claim": 0.89,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is GABA involved?",
+          "claim": 0.93,
+          "abstract": 0.91
+        }
+      ]
+    },
+    {
+      "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",
+      "top abstract": "Gain of toxic Apolipoprotein E4 effects in Human iPSC-Derived Neurons Is Ameliorated by a Small-Molecule Structure Corrector",
+      "similarity": 0.921,
+      "questions": [
+        {
+          "question": "Is it about neurons?",
+          "claim": 0.96,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is it about induced pluripotent stem cells or cell reprogramming?",
+          "claim": 0.96,
+          "abstract": 0.95
+        },
+        {
+          "question": "Is protein phosphorylation involved?",
+          "claim": 0.95,
+          "abstract": 0.94
+        },
+        {
+          "question": "Is GABA involved?",
+          "claim": 0.9,
+          "abstract": 0.91
+        },
+        {
+          "question": "Is it primarily in vitro cell culture work?",
+          "claim": 0.91,
+          "abstract": 0.89
+        }
+      ]
+    }
+  ],
+  "misses": [
+    {
+      "claim": "0-dimensional biomaterials show inductive properties.",
+      "top abstract": "Electrical, optical, and structural properties of indium-tin-oxide thin films for organic light-emitting devices",
+      "similarity": 0.816,
+      "questions": [
+        {
+          "question": "Is it about engineering, materials or nanotechnology?",
+          "claim": 0.89,
+          "abstract": 0.94
+        },
+        {
+          "question": "Is it primarily in vitro cell culture work?",
+          "claim": 0.59,
+          "abstract": 0.17
+        },
+        {
+          "question": "Is it set in Europe?",
+          "claim": 0.35,
+          "abstract": 0.26
+        },
+        {
+          "question": "Is it set in the United States?",
+          "claim": 0.39,
+          "abstract": 0.21
+        },
+        {
+          "question": "Is it about China or East Asia?",
+          "claim": 0.29,
+          "abstract": 0.25
+        }
+      ]
+    },
+    {
+      "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "top abstract": "The essence of SNPs.",
+      "similarity": 0.826,
+      "questions": [
+        {
+          "question": "Is it about genetic variants or mutations?",
+          "claim": 0.97,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is it about population genetics or natural selection?",
+          "claim": 0.74,
+          "abstract": 0.86
+        },
+        {
+          "question": "Does it study humans?",
+          "claim": 0.65,
+          "abstract": 0.86
+        },
+        {
+          "question": "Does it use genome or RNA sequencing?",
+          "claim": 0.95,
+          "abstract": 0.55
+        },
+        {
+          "question": "Is it about phylogenetics?",
+          "claim": 0.49,
+          "abstract": 0.51
+        }
+      ]
+    },
+    {
+      "claim": "5% of perinatal mortality is due to low birth weight.",
+      "top abstract": "Neonatal Mortality Levels for 193 Countries in 2009 with Trends since 1990: A Systematic Analysis of Progress, Projections, and Priorities",
+      "similarity": 0.747,
+      "questions": [
+        {
+          "question": "Is it about newborns or neonatal care?",
+          "claim": 0.86,
+          "abstract": 0.96
+        },
+        {
+          "question": "Is it about mortality?",
+          "claim": 0.78,
+          "abstract": 0.95
+        },
+        {
+          "question": "Is it about children or infants?",
+          "claim": 0.75,
+          "abstract": 0.88
+        },
+        {
+          "question": "Does it study humans?",
+          "claim": 0.78,
+          "abstract": 0.83
+        },
+        {
+          "question": "Is it about low- or middle-income countries?",
+          "claim": 0.42,
+          "abstract": 0.85
+        }
+      ]
+    },
+    {
+      "claim": "A deficiency of vitamin B12 increases blood levels of homocysteine.",
+      "top abstract": "Homocysteine and other thiols in plasma and urine: automated determination and sample stability.",
+      "similarity": 0.778,
+      "questions": [
+        {
+          "question": "Is homocysteine or folate involved?",
+          "claim": 0.97,
+          "abstract": 0.97
+        },
+        {
+          "question": "Is it about blood or bone marrow?",
+          "claim": 0.85,
+          "abstract": 0.79
+        },
+        {
+          "question": "Is amino acid metabolism involved?",
+          "claim": 0.84,
+          "abstract": 0.77
+        },
+        {
+          "question": "Is it about diagnostic tests or biomarkers?",
+          "claim": 0.55,
+          "abstract": 0.9
+        },
+        {
+          "question": "Is it about metabolism?",
+          "claim": 0.66,
+          "abstract": 0.39
+        }
+      ]
+    },
+    {
+      "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "top abstract": "GENOTYPING OF THALASSEMIA IN MICROCYTIC HYPOCHROMIC ANEMIA PATIENTS FROM SOUTHWEST REGION OF IRAN",
+      "similarity": 0.835,
+      "questions": [
+        {
+          "question": "Is it about anemia or red blood cell disorders?",
+          "claim": 0.96,
+          "abstract": 0.97
+        },
+        {
+          "question": "Is it about blood or bone marrow?",
+          "claim": 0.92,
+          "abstract": 0.95
+        },
+        {
+          "question": "Is it about inherited genetic disorders?",
+          "claim": 0.89,
+          "abstract": 0.91
+        },
+        {
+          "question": "Is it about genetic variants or mutations?",
+          "claim": 0.79,
+          "abstract": 0.93
+        },
+        {
+          "question": "Does it study humans?",
+          "claim": 0.59,
+          "abstract": 0.91
+        }
+      ]
+    }
+  ]
+}

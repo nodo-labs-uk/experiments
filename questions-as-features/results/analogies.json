@@ -1,0 +1,264 @@
+{
+  "capitals": {
+    "questions": 95.5,
+    "questions without the 11 country questions": 90.9,
+    "BGE-M3": 87.1,
+    "OpenAI": 87.1
+  },
+  "dishes": {
+    "questions": 82.6,
+    "questions without the 11 country questions": 69.7,
+    "BGE-M3": 40.9,
+    "OpenAI": 78.0
+  },
+  "edits": [
+    {
+      "start": "New York",
+      "minus": [
+        "the United States"
+      ],
+      "plus": [
+        "rain",
+        "fish and chips"
+      ],
+      "changed": [
+        {
+          "question": "Is it associated with the United States?",
+          "from": 0.95,
+          "to": 0.0
+        },
+        {
+          "question": "Is it associated with rain?",
+          "from": 0.23,
+          "to": 1.0
+        },
+        {
+          "question": "Is it associated with fish and chips?",
+          "from": 0.1,
+          "to": 1.0
+        }
+      ],
+      "questions: set answers": [
+        "Toronto",
+        "Vancouver",
+        "Seattle"
+      ],
+      "questions: add words": [
+        "Manchester",
+        "London",
+        "Edinburgh"
+      ],
+      "BGE-M3: add words": [
+        "London",
+        "Paris",
+        "Oslo"
+      ],
+      "OpenAI: add words": [
+        "London",
+        "Berlin",
+        "Chicago"
+      ]
+    },
+    {
+      "start": "London",
+      "minus": [
+        "rain"
+      ],
+      "plus": [
+        "sunshine",
+        "beach"
+      ],
+      "changed": [
+        {
+          "question": "Is it associated with rain?",
+          "from": 0.5,
+          "to": 0.0
+        },
+        {
+          "question": "Is it associated with sunshine?",
+          "from": 0.23,
+          "to": 1.0
+        },
+        {
+          "question": "Is it associated with beaches?",
+          "from": 0.13,
+          "to": 1.0
+        }
+      ],
+      "questions: set answers": [
+        "Dublin",
+        "Edinburgh",
+        "Manchester"
+      ],
+      "questions: add words": [
+        "Sydney",
+        "Lisbon",
+        "Cape Town"
+      ],
+      "BGE-M3: add words": [
+        "Madrid",
+        "Istanbul",
+        "Los Angeles"
+      ],
+      "OpenAI: add words": [
+        "Berlin",
+        "New York",
+        "Sydney"
+      ]
+    },
+    {
+      "start": "Paris",
+      "minus": [
+        "France"
+      ],
+      "plus": [
+        "snow",
+        "Russia"
+      ],
+      "changed": [
+        {
+          "question": "Is it associated with France?",
+          "from": 0.95,
+          "to": 0.0
+        },
+        {
+          "question": "Is it associated with snow?",
+          "from": 0.12,
+          "to": 1.0
+        },
+        {
+          "question": "Is it associated with Russia?",
+          "from": 0.02,
+          "to": 1.0
+        }
+      ],
+      "questions: set answers": [
+        "Vienna",
+        "Prague",
+        "Rome"
+      ],
+      "questions: add words": [
+        "Moscow",
+        "Prague",
+        "Berlin"
+      ],
+      "BGE-M3: add words": [
+        "Moscow",
+        "Tokyo",
+        "London"
+      ],
+      "OpenAI: add words": [
+        "Moscow",
+        "Berlin",
+        "Seattle"
+      ]
+    },
+    {
+      "start": "Tokyo",
+      "minus": [
+        "Japan"
+      ],
+      "plus": [
+        "the United States"
+      ],
+      "changed": [
+        {
+          "question": "Is it associated with Japan?",
+          "from": 0.97,
+          "to": 0.0
+        },
+        {
+          "question": "Is it associated with the United States?",
+          "from": 0.03,
+          "to": 1.0
+        }
+      ],
+      "questions: set answers": [
+        "Osaka",
+        "Seoul",
+        "Bangkok"
+      ],
+      "questions: add words": [
+        "New York",
+        "Chicago",
+        "Anchorage"
+      ],
+      "BGE-M3: add words": [
+        "Los Angeles",
+        "Seattle",
+        "Paris"
+      ],
+      "OpenAI: add words": [
+        "New York",
+        "Los Angeles",
+        "Honolulu"
+      ]
+    }
+  ],
+  "questions": [
+    "Is it associated with Europe?",
+    "Is it associated with Asia?",
+    "Is it associated with Africa?",
+    "Is it associated with North America?",
+    "Is it associated with South America?",
+    "Is it associated with Australia or Oceania?",
+    "Is it associated with the Middle East?",
+    "Is it associated with the United States?",
+    "Is it associated with the United Kingdom?",
+    "Is it associated with Spain?",
+    "Is it associated with Japan?",
+    "Is it associated with Russia?",
+    "Is it associated with France?",
+    "Is it associated with Italy?",
+    "Is it associated with Germany?",
+    "Is it associated with China?",
+    "Is it associated with India?",
+    "Is it associated with Brazil?",
+    "Is it associated with rain?",
+    "Is it associated with snow?",
+    "Is it associated with sunshine?",
+    "Is it associated with hot weather?",
+    "Is it associated with cold weather?",
+    "Is it associated with a tropical climate?",
+    "Is it associated with deserts?",
+    "Is it associated with wind or storms?",
+    "Is it associated with fog or grey skies?",
+    "Is it associated with a Mediterranean climate?",
+    "Is it associated with beaches?",
+    "Is it associated with the sea or ocean?",
+    "Is it associated with mountains?",
+    "Is it associated with islands?",
+    "Is it associated with rivers or lakes?",
+    "Is it associated with forests?",
+    "Is it associated with big cities?",
+    "Is it associated with a capital city?",
+    "Is it associated with small towns or villages?",
+    "Is it associated with rural countryside?",
+    "Is it associated with tourism?",
+    "Is it associated with wealth?",
+    "Is it associated with heavy industry?",
+    "Is it associated with ports or harbours?",
+    "Is it associated with the English language?",
+    "Is it associated with the Spanish language?",
+    "Is it associated with the French language?",
+    "Is it associated with the Arabic language?",
+    "Is it associated with the Chinese language?",
+    "Is it associated with the Russian language?",
+    "Is it associated with Christianity?",
+    "Is it associated with Islam?",
+    "Is it associated with Buddhism or Hinduism?",
+    "Is it associated with ancient history?",
+    "Is it associated with a former empire?",
+    "Is it associated with a colonial past?",
+    "Is it associated with a monarchy?",
+    "Is it associated with communism?",
+    "Is it associated with fish and chips?",
+    "Is it associated with seafood?",
+    "Is it associated with rice?",
+    "Is it associated with spicy food?",
+    "Is it associated with pasta or bread?",
+    "Is it associated with tea?",
+    "Is it associated with wine?",
+    "Is it associated with meat-heavy dishes?"
+  ]
+}
